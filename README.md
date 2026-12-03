@@ -16,7 +16,7 @@
 ## 한국어
 
 > [!NOTE]
-> **비공식 팬 메이드 도구입니다**(게임사 NEOWIZ · GAMFSN 과 무관). 재화 · 전투 · 확률 같은 게임 결과는 바꾸지 않는 편의 기능만 담았지만, 외부 도구인 만큼 사용은 본인 판단으로 해 주세요. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
+> **비공식 팬 메이드 도구입니다**(게임사 NEOWIZ · GAMFSN 과 무관). 편의 기능만 담았지만, 외부 도구인 만큼 사용은 본인 판단으로 해 주세요. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 ### 소개
 브라운더스트2 **PC 판**용 BepInEx 5 플러그인 모음입니다.  
@@ -133,7 +133,7 @@
 ## English
 
 > [!NOTE]
-> **An unofficial fan-made tool** (not affiliated with NEOWIZ · GAMFSN). It only contains convenience features that do not change game results such as currency, battles or rates, but since it is an external tool, please use it at your own discretion. By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
+> **An unofficial fan-made tool** (not affiliated with NEOWIZ · GAMFSN). Since it is an external tool, please use it at your own discretion. By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 ### Overview
 A collection of BepInEx 5 plugins for the **PC version** of Brown Dust 2.  
@@ -250,7 +250,7 @@ By installing or using this tool, you agree to the following.
 ## 日本語
 
 > [!NOTE]
-> **非公式のファンメイドツールです**（ゲーム会社 NEOWIZ · GAMFSN とは無関係）。通貨・バトル・確率などゲームの結果は変えない便利機能だけを入れていますが、外部ツールですので、ご自身の判断でお使いください。インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
+> **非公式のファンメイドツールです**（ゲーム会社 NEOWIZ · GAMFSN とは無関係）。外部ツールですので、ご自身の判断でお使いください。インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
 ### 概要
 ブラウンダスト2 **PC版** 用の BepInEx 5 プラグイン集です。  
@@ -367,7 +367,7 @@ By installing or using this tool, you agree to the following.
 ## 繁體中文
 
 > [!NOTE]
-> **非官方的粉絲自製工具**（與遊戲公司 NEOWIZ · GAMFSN 無關）。只收錄不會改變貨幣・戰鬥・機率等遊戲結果的便利功能，但畢竟是外部工具，請自行判斷是否使用。安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
+> **非官方的粉絲自製工具**（與遊戲公司 NEOWIZ · GAMFSN 無關）。畢竟是外部工具，請自行判斷是否使用。安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
 ### 簡介
 專為棕色塵埃2 **PC 版** 製作的 BepInEx 5 插件組合。  
