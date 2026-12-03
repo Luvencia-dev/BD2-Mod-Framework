@@ -15,9 +15,8 @@
 
 ## 한국어
 
-> [!CAUTION]
-> **비공식 베타 도구입니다.** 게임사(NEOWIZ · GAMFSN)와 무관하며, 사용 시 게임 약관 위반으로 계정 제재를 받을 수 있습니다.  
-> **이 도구를 설치하거나 사용하면 맨 아래 [면책 사항](#disclaimer-ko) 전부에 동의한 것으로 봅니다.** 동의하지 않으면 설치하지 마세요.
+> [!NOTE]
+> **비공식 팬 메이드 도구입니다**(게임사 NEOWIZ · GAMFSN 과 무관). 재화 · 전투 · 확률 같은 게임 결과는 바꾸지 않는 편의 기능만 담았지만, 외부 도구인 만큼 사용은 본인 판단으로 해 주세요. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 ### 소개
 브라운더스트2 **PC 판**용 BepInEx 5 플러그인 모음입니다.  
@@ -41,8 +40,8 @@
 
 - **스페셜 무한 뽑기 — 자동 다시 뽑기 (기본 꺼짐)**
   - 결과 화면에서 설정한 조건(5성 코스튬 N개 이상 · 지정 코스튬 최대 5개)이 나올 때까지 **무료 '다시 뽑기'만** 반복하고, 조건을 만족하면 자동으로 멈춥니다.
-  - **확정(유료 구매) 버튼은 자동으로 누르지 않도록 만들어졌습니다.** 확정은 반드시 직접 해 주세요.
-  - 요청은 한 번에 하나씩, 결과가 나온 뒤 설정한 간격(2 · 3초)을 두고 보냅니다. 회당 최대 횟수(100 · 500 · 999회) 제한이 있으며, 서버 오류 · 응답 지연 · 화면 이동 · 직접 클릭 · 보유 다이아 변동이 감지되면 즉시 멈춥니다.
+  - **확정(유료 구매) 버튼은 자동으로 누르지 않도록 만들어졌습니다.** 확정은 직접 해 주세요.
+  - 요청은 한 번에 하나씩, 결과가 나온 뒤 설정한 간격(2 · 3초)을 두고 보냅니다. 회당 최대 횟수(100 · 500 · 999회) 제한이 있으며, 서버 오류 · 응답 지연 · 화면 이동 · 직접 클릭 · 보유 다이아 변동이 감지되면 바로 멈춥니다.
 - **새 장비 자동 잠금**
   - 새로 얻은 장비 중 선택한 등급·종류를 게임 자체의 잠금 기능(잠금 버튼과 동일한 요청)으로 자동 잠금합니다.
   - 그 외 전투 · 보상 · 재화 · 확률에 관한 요청은 보내지 않습니다.
@@ -66,15 +65,15 @@
 5. **게임을 켜고 `F7` 을 누릅니다.**  
    **처음에는 모든 기능이 꺼진 상태로 시작합니다.** F7 창에서 필요한 기능만 켜서 사용하세요.
 
-> [!WARNING]
-> **압축 풀 때 주의:** Windows '압축 풀기'는 기본적으로 zip 이름 폴더를 한 겹 더 만듭니다(예: `게임 폴더\BD2MF_v1.0.13\BepInEx`). 이 상태에서는 동작하지 않으니, **게임 폴더 자체에 직접 풀거나** zip 안의 `BepInEx` 폴더를 게임 폴더로 끌어다 놓으세요.
+> [!IMPORTANT]
+> **압축 풀 때 한 가지:** Windows '압축 풀기'는 zip 이름으로 폴더를 한 겹 더 만들 때가 있어요(예: `게임 폴더\BD2MF_v1.0.13\BepInEx`). 이렇게 되면 불러오지 못하니, **게임 폴더에 바로 풀거나** zip 안의 `BepInEx` 폴더를 게임 폴더로 끌어다 놓아 주세요.
 
 > [!NOTE]
 > **기존 BepInEx 설정 유지하기:** zip 에는 F7 창이 열리도록 `HideManagerGameObject = true` 가 설정된 `BepInEx\config\BepInEx.cfg` 가 포함되어 기존 파일을 덮어씁니다. 기존 `BepInEx.cfg` 를 유지하려면 이 파일만 제외하고 푼 뒤, `[Chainloader]` 항목에 `HideManagerGameObject = true` 를 직접 넣어 주세요.
 
 #### 기존에 다른 모드 플러그인을 쓰던 분
-- **같은 기능을 하는 다른 플러그인은 반드시 지우세요.** 함께 설치하면 기능이 겹치거나 충돌할 수 있습니다. *(BepInEx 본체는 그대로 두셔도 됩니다.)*
-- ⚠️ **삭제하기 전에** 기존 플러그인 안의 `mods` 폴더(캐릭터 Mod)를 먼저 `BepInEx\plugins\BD2MF\BD2ModFramework\mods` 로 옮기거나 백업하세요. 플러그인 폴더를 통째로 지우면 모드까지 함께 삭제되어 복구하기 어렵습니다. *(폴더가 아직 없으면 같은 이름으로 새로 만들면 됩니다.)*
+- **같은 기능을 하는 다른 플러그인은 지워 주세요.** 함께 두면 기능이 겹칠 수 있어요. *(BepInEx 본체는 그대로 두셔도 됩니다.)*
+- **지우기 전에** 기존 플러그인 안의 `mods` 폴더(캐릭터 Mod)를 먼저 `BepInEx\plugins\BD2MF\BD2ModFramework\mods` 로 옮기거나 백업해 두세요. 플러그인 폴더를 통째로 지우면 안의 모드도 함께 지워지니, 이 순서만 지켜 주시면 됩니다. *(폴더가 아직 없으면 같은 이름으로 새로 만들면 됩니다.)*
 - 옮긴 뒤 게임에서 **F7 → 캐릭터 Mod → 캐릭터 Mod 활성화**를 켜세요.
 
 ### 사용 · 업데이트 · 제거
@@ -84,11 +83,8 @@
 - 기능 오류나 게임 업데이트 직후 자동 점검 결과는 **F7 → 알림** 에서 확인할 수 있습니다.
 - 캐릭터 Mod 는 `BepInEx\plugins\BD2MF\BD2ModFramework\mods` 폴더에 넣습니다. *(모드 파일은 배포본에 포함되지 않습니다.)*
 
-> [!WARNING]
-> **음성 버전 사용 시 주의:** 대사가 재생되는 중(로비 대사 · 전투 · 인연 손님 에피소드 진행 중)에 음성 설정을 바꾸면 대사가 끊기거나 다음 장면부터 적용될 수 있습니다. 가급적 로비나 메뉴 화면에서 변경해 주세요.
-
-> [!TIP]
-> **구글 플레이 게임즈(PC) 판 최적화 팁** (백그라운드 자원 절약 · 패치 날 업데이트 방법) → [TIPS_GooglePlayGames.md](TIPS_GooglePlayGames.md#한국어)
+> [!NOTE]
+> **음성 버전 팁:** 대사가 나오는 중(로비 대사 · 전투 · 인연 손님 에피소드 진행 중)에 음성 설정을 바꾸면 그 대사가 끊기거나 다음 장면부터 적용될 수 있어요. 로비나 메뉴 화면에서 바꾸면 깔끔합니다.
 
 #### 업데이트
 - 새 버전 zip 을 설치 때와 같은 방법으로 게임 폴더에 덮어 풀면 됩니다.
@@ -101,37 +97,31 @@
 - **BepInEx 까지 제거:** 게임 폴더의 `BepInEx` 폴더, `winhttp.dll`, `doorstop_config.ini` 를 삭제합니다.
 
 #### 알려진 문제 · 문의
-- 스페셜 무한 뽑기 자동은 새 기능입니다. 처음에는 화면을 지켜보며 사용해 주세요. `'연출 건너뛰기'` 를 끄면 게임 AUTO 가 꺼져 있을 때 60초 뒤 자동 정지합니다.
+- 스페셜 무한 뽑기 자동은 새로 들어간 기능이라, 처음 몇 번은 화면을 보면서 써 보세요. `'연출 건너뛰기'` 를 끄면 게임 AUTO 가 꺼져 있을 때 60초 뒤 자동으로 멈춥니다.
 - F7 창이 열리지 않으면 `BepInEx\config\BepInEx.cfg` 에 `HideManagerGameObject = true` 가 설정되어 있는지 확인해 주세요.
 - 버그 제보 및 문의는 [GitHub Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues) 에 남겨 주세요. 게임 버전, 발생 상황, `BepInEx\LogOutput.log` 를 함께 올려 주시면 도움이 됩니다. *(업로드 전 개인 정보가 없는지 확인해 주세요.)*
 
 ---
 
 <a id="disclaimer-ko"></a>
-### ⚠️ 면책 사항 (Disclaimer)
+### 안내 · 면책 (Disclaimer)
 
-**이 도구를 설치하거나 사용하면 아래 내용 전부에 동의한 것으로 봅니다. 동의하지 않으면 설치하거나 사용하지 마세요.**
+설치하거나 사용하면 아래 내용에 동의한 것으로 봅니다.
 
 #### 책임 및 보증
-- 개인이 만든 **비공식 베타 도구**입니다. 게임사(**NEOWIZ · GAMFSN**)와 아무런 관계가 없으며, 승인 · 보증 · 지원을 받지 않습니다.
-- 게임 이용약관은 외부 프로그램 사용을 금지할 수 있으며, **사용 시 계정 제재(경고 · 정지 · 영구 정지 등)를 받을 수 있습니다.**
-- **게임을 하는 동안 이 도구 때문에 발생하는 모든 피해는 전적으로 사용자 본인의 책임입니다. 제작자는 어떠한 책임도 지지 않으며, 어떠한 보상도 하지 않습니다.** 예를 들면 다음과 같습니다.
-  - 계정 제재 또는 계정 손실
-  - 아이템 · 재화 · 장비 · 코스튬 · 진행도 등 게임 데이터의 손실 또는 의도치 않은 변경(자동 잠금 · 스페셜 무한 뽑기 등이 의도와 다르게 동작한 경우 포함)
-  - 원하던 뽑기 결과를 놓치거나 지나친 경우
-  - 게임 강제 종료 · 멈춤 · 오류 · 화면 이상 및 게임 업데이트 이후의 오작동
-  - 컴퓨터 · 저장 장치 · 다른 프로그램의 문제
-  - 그 밖의 모든 직접적 · 간접적 · 부수적 손해
-- **공식 배포처는 이 저장소의 Releases 하나뿐입니다.** 다른 곳에서 받은 파일(재업로드 · 변조된 zip 등)에는 악성 코드가 들어 있을 수 있으며, 그로 인한 피해에 대해서도 책임지지 않습니다.
-- 캐릭터 Mod 등 **다른 사람이 만든 모드 파일은 이 도구와 별개**입니다. 그 내용 · 권리 · 문제에 대한 책임은 해당 모드 제작자와 사용자에게 있습니다.
-- 이 도구는 **있는 그대로(AS IS)** 제공되며, 정상 동작 · 안전성 · 특정 목적 적합성 등 명시적 · 묵시적 어떤 보증도 하지 않습니다.
+- 개인이 만든 **비공식 팬 메이드 도구**(베타)입니다. 게임사(**NEOWIZ · GAMFSN**)와 관계가 없으며, 승인 · 보증 · 지원을 받지 않습니다.
+- 외부 도구인 만큼 게임 이용약관과 맞지 않을 수 있으니, 사용은 본인 판단으로 해 주세요.
+- **이 도구로 생긴 문제는 제작자가 책임지거나 보상하지 않습니다.**
+- **공식 배포처는 이 저장소의 Releases 하나뿐입니다.** 다른 곳에 다시 올라온 파일은 변조되었을 수 있으니 주의해 주세요.
+- 캐릭터 Mod 등 다른 사람이 만든 모드 파일은 이 도구와 별개이며, 그 내용과 권리는 해당 제작자에게 있습니다.
+- 이 도구는 **있는 그대로(AS IS)** 제공되며, 어떤 보증도 하지 않습니다.
 
 #### 업데이트 · 지원 · 게임사와의 관계 · 개인 정보
-- **개발자 사정에 따라 업데이트 · 지원 · 배포는 언제든 예고 없이 중단될 수 있습니다.** 버그 수정 · 문의 답변 · 향후 게임 업데이트 대응은 보장하지 않으며, 게임 업데이트로 일부 또는 전체 기능이 언제든 멈출 수 있습니다.
-- 이 도구는 전투 결과 · 보상 · 재화 · 확률 또는 다른 이용자와의 경쟁에 영향을 주는 기능을 넣지 않는 것을 원칙으로 합니다(무한 뽑기도 무료 '다시 뽑기'만 반복하며 확률은 건드리지 않습니다). 다만 제재 여부는 전적으로 게임사가 판단하므로 위 면책이 그대로 적용됩니다.
-- 게임사의 약관이나 공지가 이러한 도구 사용을 금지하는 경우, 그에 따라 사용을 중단해 주세요. **게임사의 요청이 있으면 해당 기능을 제거하거나 배포를 중단할 수 있습니다.**
-- 이 도구는 제작자나 외부 서버로 어떤 정보도 전송하지 않으며 개인 정보를 수집하지 않습니다. 게임 서버로 가는 요청은 게임 자체 기능(예: 새 장비 잠금 · 무한 뽑기의 다시 뽑기 · 음성 파일 불러오기 등)을 그대로 호출하는 것뿐입니다.
-- 이 면책 사항은 관련 법령이 허용하는 가장 넓은 범위까지 적용됩니다. 예고 없이 변경될 수 있으며 이 저장소의 최신 README 가 기준입니다. 번역 간 차이가 있을 경우 **한국어 원문**이 우선합니다.
+- 개발자 사정에 따라 업데이트 · 지원 · 배포는 예고 없이 중단될 수 있고, 게임 업데이트로 일부 기능이 멈출 수 있습니다.
+- 전투 결과 · 보상 · 재화 · 확률이나 다른 이용자와의 경쟁에 영향을 주는 기능은 넣지 않는 것을 원칙으로 합니다(무한 뽑기도 무료 '다시 뽑기'만 반복하며 확률은 건드리지 않습니다).
+- 게임사의 약관이나 공지가 이런 도구 사용을 금지하면 그에 따라 주세요. **게임사의 요청이 있으면 해당 기능을 제거하거나 배포를 중단할 수 있습니다.**
+- 제작자나 외부 서버로 어떤 정보도 보내지 않으며 개인 정보를 모으지 않습니다. 게임 서버로 가는 요청은 게임 자체 기능(새 장비 잠금 · 무한 뽑기의 다시 뽑기 · 음성 파일 불러오기 등)을 그대로 부르는 것뿐입니다.
+- 이 안내는 관련 법령이 허용하는 범위에서 적용되며, 예고 없이 바뀔 수 있습니다(이 저장소의 최신 README 기준, 번역 간 차이가 있으면 한국어 원문 우선).
 
 ### 저작권 및 라이선스
 - **모드:** © 2026 Luvencia-dev — All rights reserved. **개인 · 비상업적 사용만 허용**하며, 재배포 · 수정판 배포 · 판매를 금지합니다(공식 저장소 링크 공유는 허용). 자세한 내용은 [LICENSE](LICENSE) 를 참고하세요.
@@ -142,9 +132,8 @@
 
 ## English
 
-> [!CAUTION]
-> **Unofficial beta tool.** Not affiliated with NEOWIZ or GAMFSN. Using third-party plugins may violate the game's Terms of Service and result in account sanctions.  
-> **By installing or using this tool, you agree to the full [Disclaimer](#disclaimer-en) at the bottom of this section.** If you do not agree, do not install it.
+> [!NOTE]
+> **An unofficial fan-made tool** (not affiliated with NEOWIZ · GAMFSN). It only contains convenience features that do not change game results such as currency, battles or rates, but since it is an external tool, please use it at your own discretion. By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 ### Overview
 A collection of BepInEx 5 plugins for the **PC version** of Brown Dust 2.  
@@ -168,8 +157,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 
 - **Special Infinite Draw — Auto Redraw (off by default)**
   - On the Special Infinite Draw result screen, repeats **only the free "Redraw"** until your stop conditions are met (at least N 5★ costumes · up to 5 picked costumes), then stops automatically.
-  - **Built never to press the Confirm (paid purchase) button.** Always confirm manually yourself.
-  - Sends one request at a time with a configurable delay (2 or 3 s) after each result settles, with a per-run cap (100 / 500 / 999). Stops immediately on a server error, timeout, screen change, manual click, or any decrease in your Dia balance.
+  - **Built never to press the Confirm (paid purchase) button.** Please confirm it yourself.
+  - Sends one request at a time with a configurable delay (2 or 3 s) after each result settles, with a per-run cap (100 / 500 / 999). Stops right away on a server error, timeout, screen change, manual click, or any decrease in your Dia balance.
 - **Auto-lock New Gear**
   - Locks newly acquired gear matching your chosen grades/types using the game's built-in lock function (the exact same request as pressing the lock button).
   - No requests related to battles, rewards, currency, or drop rates are ever sent.
@@ -193,15 +182,15 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 5. **Start the game and press `F7`.**  
    **All features start turned off by default.** Enable only the features you want in the F7 window.
 
-> [!WARNING]
-> **Watch out for extra folders when extracting:** Windows "Extract All" defaults to creating a subfolder named after the zip (e.g., `game folder\BD2MF_v1.0.13\BepInEx`), which will not load. **Extract directly into the game folder**, or open the zip and drag its `BepInEx` folder into the game folder so `BepInEx` sits right next to `BrownDust II.exe`.
+> [!IMPORTANT]
+> **One thing when extracting:** Windows "Extract All" may create an extra folder named after the zip (e.g. `game folder\BD2MF_v1.0.13\BepInEx`), and then it won't load. **Extract directly into the game folder**, or drag the `BepInEx` folder inside the zip into the game folder.
 
 > [!NOTE]
 > **Keeping your existing BepInEx.cfg:** The zip includes `BepInEx\config\BepInEx.cfg` with `HideManagerGameObject = true` (required for F7 to open) and will overwrite an existing file. To preserve your current settings, skip that file when extracting and manually add `HideManagerGameObject = true` under `[Chainloader]` in your `BepInEx.cfg`.
 
 #### Migrating from another mod plugin
-- **Remove other plugins that provide overlapping features.** Running both at once can cause conflicts. *(You can keep BepInEx itself.)*
-- ⚠️ **Before deleting the old plugin**, move or back up its `mods` folder (your character mods) into `BepInEx\plugins\BD2MF\BD2ModFramework\mods` first. Deleting the old plugin folder removes everything inside it and is hard to undo. *(Create the folder if it doesn't exist yet.)*
+- **Please remove other plugins that provide the same features.** Using both may make features overlap. *(You can keep BepInEx itself.)*
+- **Before deleting the old plugin**, move or back up its `mods` folder (your character mods) into `BepInEx\plugins\BD2MF\BD2ModFramework\mods` first. Deleting the plugin folder also deletes the mods inside it, so just keep this order. *(If the folder doesn't exist yet, simply create it with that name.)*
 - Launch the game and enable **F7 → Character Mod → Enable character mods**.
 
 ### Usage · Update · Uninstall
@@ -211,11 +200,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 - Feature errors and post-update check results appear under **F7 → Notices**.
 - Place character mods in `BepInEx\plugins\BD2MF\BD2ModFramework\mods`. *(No mod files are included in the release.)*
 
-> [!WARNING]
-> **Voice Version note:** Changing voice settings while a voice line is playing (in the lobby, in battle, or during a Fated Guest episode) may cut off the line or delay the change until the next scene. Whenever possible, change voice settings from the lobby or a menu screen.
-
-> [!TIP]
-> **Google Play Games (PC) optimization tips** (stop background resource usage & how to update on patch day) → [TIPS_GooglePlayGames.md](TIPS_GooglePlayGames.md#english)
+> [!NOTE]
+> **Voice Version tip:** Changing voice settings while a line is playing (lobby, battle, or a Fated Guest episode) may cut off that line or apply the change from the next scene. Changing it in the lobby or a menu screen works best.
 
 #### Updating
 - Extract the new release zip directly over the game folder the same way.
@@ -235,30 +221,24 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 ---
 
 <a id="disclaimer-en"></a>
-### ⚠️ Disclaimer
+### Notice & Disclaimer
 
-**By installing or using this tool, you agree to all terms below. If you do not agree, do not install or use it.**
+By installing or using this tool, you agree to the following.
 
-#### Responsibility & No Warranty
-- This is an **unofficial beta tool** created by an individual. It is not affiliated with, endorsed by, or supported by **NEOWIZ** or **GAMFSN**.
-- The game's Terms of Service may prohibit third-party tools. **Using this tool may lead to account sanctions (warning, temporary suspension, permanent ban, etc.).**
-- **Any damage that occurs while playing due to this tool is solely your own responsibility. The author accepts no liability of any kind and provides no compensation**, including for:
-  - account sanctions or loss of access to your account;
-  - loss of or unintended changes to game data such as items, currency, gear, costumes, or progression (including when Auto-lock or Special Infinite Draw behaves differently than intended);
-  - missing or passing over a desired draw result;
-  - game crashes, freezes, errors, visual issues, or malfunctions after game updates;
-  - issues affecting your PC, storage, or other software;
-  - any other direct, indirect, incidental, or consequential damages.
-- **The only official download source is this repository's Releases page.** Files obtained elsewhere (re-uploads or modified archives) may contain malware, and the author bears no responsibility for them.
-- **Third-party mod files** (such as character mods) **are completely separate from this tool.** Responsibility for their content, rights, and issues belongs solely to their creators and users.
-- Provided **"AS IS"**, without warranty of any kind, express or implied, including as to proper operation, safety, or fitness for a particular purpose.
+#### Responsibility & Warranty
+- This is an **unofficial fan-made tool** (beta) made by an individual. It is not affiliated with, endorsed by or supported by the game company (**NEOWIZ · GAMFSN**).
+- As an external tool, it may not be in line with the game's Terms of Service, so please use it at your own discretion.
+- **The author is not responsible for, and does not compensate for, problems caused by this tool.**
+- **The only official download is this repository's Releases.** Files re-uploaded elsewhere may have been modified, so please be careful.
+- Mod files made by other people, such as character mods, are separate from this tool; their content and rights belong to their makers.
+- This tool is provided **"AS IS"**, without any warranty.
 
-#### Updates · Support · Game Company & Privacy
-- **Updates, support, and distribution may stop at any time without notice**, depending on the developer's circumstances. Bug fixes, issue replies, and compatibility with future game updates are not guaranteed; a game update may break part or all of this tool at any time.
-- As a principle, this tool avoids features affecting battle outcomes, rewards, currency, drop rates, or competitive play (Infinite Draw only presses the free "Redraw" and does not alter rates). However, enforcement is solely up to the game company, and the full disclaimer above still applies.
-- If the game's Terms or official notices prohibit tools like this, stop using it accordingly. **Upon request from the game company, features may be removed or distribution may be discontinued.**
-- This tool sends no telemetry or data to the author or any external server and collects no personal information. Any requests to game servers are standard calls to the game's own features (e.g., locking new gear, Infinite Draw redraw, or loading voice assets).
-- This disclaimer applies to the fullest extent permitted by applicable law. It may change without notice, and the latest README in this repository prevails. If translations differ, the **Korean text** governs.
+#### Updates · Support · Game Company · Privacy
+- Updates, support and distribution may stop without notice depending on the developer's circumstances, and a game update may stop some features from working.
+- As a rule, this tool does not include features that affect battle results, rewards, currency, rates or competition with other players (Infinite Draw only repeats the free "Redraw" and does not touch any rates).
+- If the game's Terms or notices prohibit tools like this, please follow them. **If the game company asks, features may be removed or distribution may be stopped.**
+- This tool sends no information to the author or any outside server and collects no personal data. The only requests to the game server are the game's own features called as they are (locking new gear, Infinite Draw redraw, loading voice files, etc.).
+- This notice applies to the extent permitted by applicable law and may change without notice (the latest README in this repository applies; if translations differ, the Korean text prevails).
 
 ### Copyright & License
 - **Mod:** © 2026 Luvencia-dev — All rights reserved. **Personal, non-commercial use only.** Redistribution, distribution of modified versions, and commercial use/sale are prohibited (sharing a link to this repository is welcome). See [LICENSE](LICENSE) for full terms.
@@ -269,9 +249,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 
 ## 日本語
 
-> [!CAUTION]
-> **非公式のベータ版ツールです。** ゲーム会社（NEOWIZ・GAMFSN）とは無関係であり、利用規約違反によりアカウント制裁を受ける可能性があります。  
-> **インストールまたは使用した時点で、下部の [免責事項](#disclaimer-ja) のすべてに同意したものとみなします。** 同意できない場合はインストールしないでください。
+> [!NOTE]
+> **非公式のファンメイドツールです**（ゲーム会社 NEOWIZ · GAMFSN とは無関係）。通貨・バトル・確率などゲームの結果は変えない便利機能だけを入れていますが、外部ツールですので、ご自身の判断でお使いください。インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
 ### 概要
 ブラウンダスト2 **PC版** 用の BepInEx 5 プラグイン集です。  
@@ -295,8 +274,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 
 - **スペシャル無限ガチャ — 自動引き直し（初期設定オフ）**
   - 結果画面で設定した条件（★5コスチューム N個以上・指定コスチューム最大5つ）が出るまで、**無料の「引き直し」のみ**を自動で繰り返し、条件を満たすと自動停止します。
-  - **確定（有料購入）ボタンは自動で押さない設計になっています。** 確定は必ずご自身で行ってください。
-  - リクエストは1回ずつ、結果表示後に設定間隔（2秒／3秒）を空けて送信します。最大回数制限（100／500／999回）があり、サーバーエラー・応答遅延・画面切替・手動操作・所持ダイヤの減少を検知すると即座に停止します。
+  - **確定（有料購入）ボタンは自動で押さない設計になっています。** 確定はご自身で行ってください。
+  - リクエストは1回ずつ、結果表示後に設定間隔（2秒／3秒）を空けて送信します。最大回数制限（100／500／999回）があり、サーバーエラー・応答遅延・画面切替・手動操作・所持ダイヤの減少を検知するとその時点で停止します。
 - **新しい装備を自動ロック**
   - 新規獲得した装備のうち選択した等級・種類を、ゲーム本来のロック機能（ロックボタンと同じリクエスト）で自動ロックします。
   - バトル・報酬・通貨・確率に関わるリクエストは一切送信しません。
@@ -320,15 +299,15 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 5. **ゲームを起動し、`F7` を押します。**  
    **最初はすべての機能がオフになっています。** F7 ウィンドウから必要な機能だけオンにしてご使用ください。
 
-> [!WARNING]
-> **展開時のご注意：** Windows の「すべて展開」を使うと、標準では zip 名のフォルダーが二重に作られます（例：`ゲームフォルダー\BD2MF_v1.0.13\BepInEx`）。このままでは動作しないため、**展開先をゲームフォルダー直下に指定する**か、zip 内の `BepInEx` フォルダーをゲームフォルダーへ直接ドラッグ＆ドロップしてください。
+> [!IMPORTANT]
+> **展開するときのひとこと：** Windows の「すべて展開」では、zip 名のフォルダーがもう一つ作られることがあります（例：`ゲームフォルダー\BD2MF_v1.0.13\BepInEx`）。この場合は読み込まれないので、**ゲームフォルダーに直接展開する**か、zip 内の `BepInEx` フォルダーをゲームフォルダーへドラッグしてください。
 
 > [!NOTE]
 > **既存の BepInEx 設定を残したい場合：** 本 zip には F7 ウィンドウ表示に必要な `HideManagerGameObject = true` を設定した `BepInEx\config\BepInEx.cfg` が含まれており、既存ファイルを上書きします。既存設定を維持したい場合はその1ファイルだけ除外して展開し、ご自身の `BepInEx.cfg` の `[Chainloader]` に `HideManagerGameObject = true` を追記してください。
 
 #### これまで他の Mod プラグインを使っていた方
-- **同じ機能を持つ他のプラグインは必ず削除してください。** 併用すると機能が重複・競合する恐れがあります（BepInEx 本体はそのまま利用できます）。
-- ⚠️ **削除する前に**、旧プラグイン内の `mods` フォルダー（キャラクターMod）を先に `BepInEx\plugins\BD2MF\BD2ModFramework\mods` へ移動またはバックアップしてください。プラグインフォルダーごと削除すると Mod まで消えてしまい復元が困難です（フォルダーがまだない場合は同名で作成してください）。
+- **同じ機能を持つ他のプラグインは削除してください。** 一緒に使うと機能が重なることがあります（BepInEx 本体はそのまま使えます）。
+- **削除する前に**、旧プラグイン内の `mods` フォルダー（キャラクターMod）を先に `BepInEx\plugins\BD2MF\BD2ModFramework\mods` へ移動またはバックアップしてください。プラグインのフォルダーを丸ごと削除すると中の Mod も消えるので、この順番だけ守ってください（フォルダーがまだない場合は、同じ名前で作れば大丈夫です）。
 - 移動後、ゲーム内で **F7 → キャラクターMod → キャラクターModを有効化** をオンにします。
 
 ### 使い方・アップデート・アンインストール
@@ -338,11 +317,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 - エラー発生時の詳細やゲームアップデート後の自動点検結果は **F7 → 通知** に表示されます。
 - キャラクターModは `BepInEx\plugins\BD2MF\BD2ModFramework\mods` に配置します（Modファイル自体は同梱されていません）。
 
-> [!WARNING]
-> **音声バージョンのご注意：** セリフ再生中（ロビーのセリフ・バトル・絆の客エピソード進行中）に音声設定を変更すると、再生中のセリフが途切れたり、次の場面からの反映になったりする場合があります。なるべくロビーやメニュー画面で変更してください。
-
-> [!TIP]
-> **Google Play Games（PC版）の最適化ヒント**（バックグラウンド負荷の軽減・パッチ当日の更新手順）→ [TIPS_GooglePlayGames.md](TIPS_GooglePlayGames.md#日本語)
+> [!NOTE]
+> **音声バージョンのヒント：** セリフ再生中（ロビーのセリフ・バトル・絆の客エピソード進行中）に音声設定を変えると、そのセリフが途切れたり、次の場面から反映されたりすることがあります。ロビーやメニュー画面で変えるとスムーズです。
 
 #### アップデート
 - 新しい zip を初回と同じ手順でゲームフォルダーへ上書き展開してください。
@@ -362,30 +338,24 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 ---
 
 <a id="disclaimer-ja"></a>
-### ⚠️ 免責事項（Disclaimer）
+### ご案内・免責事項（Disclaimer）
 
-**本ツールをインストールまたは使用した時点で、以下のすべてに同意したものとみなします。同意できない場合はインストール・使用しないでください。**
+インストールまたは使用した時点で、以下の内容に同意したものとみなします。
 
-#### 責任および無保証
-- 本ツールは個人が制作した**非公式のベータ版ツール**です。ゲーム会社（**NEOWIZ・GAMFSN**）とは一切関係がなく、承認・保証・サポートを受けていません。
-- ゲームの利用規約により外部ツールの使用が禁止されている場合があります。**本ツールの使用により、アカウント制裁（警告・一時停止・永久停止など）を受ける可能性があります。**
-- **プレイ中に本ツールが原因で発生したすべての損害は、完全に利用者ご自身の責任となります。作者はいかなる責任も負わず、一切の補償を行いません。** 例：
-  - アカウント制裁またはアカウントの喪失
-  - アイテム・通貨・装備・コスチューム・進行状況などゲームデータの損失や意図しない変更（自動ロックやスペシャル無限ガチャ等が意図どおりに動作しなかった場合を含む）
-  - 希望していたガチャ結果を逃した・スキップしてしまった場合
-  - ゲームの強制終了・フリーズ・エラー・表示異常、およびゲームアップデート後の誤動作
-  - PC・ストレージ・他のソフトウェアに関するトラブル
-  - その他すべての直接的・間接的・付随的な損害
-- **公式の配布元は本リポジトリの Releases のみです。** 外部サイトで再配布・改変されたファイルにはマルウェアが含まれる恐れがあり、それらによる損害についても一切責任を負いません。
-- キャラクターModなど**第三者が制作した Mod ファイルは本ツールとは別個のもの**です。その内容・権利・不具合に関する責任は、各 Mod の制作者および利用者に帰属します。
-- 本ツールは**現状のまま**（AS IS）で提供され、正常動作・安全性・特定目的への適合性を含め、明示・黙示を問わず一切の保証を行いません。
+#### 責任および保証
+- 個人が作った **非公式のファンメイドツール**（ベータ版）です。ゲーム会社（**NEOWIZ · GAMFSN**）とは関係がなく、承認・保証・サポートも受けていません。
+- 外部ツールのため、ゲームの利用規約に合わない場合があります。ご自身の判断でお使いください。
+- **このツールによって生じた問題について、作者は責任を負わず、補償も行いません。**
+- **公式の配布先はこのリポジトリの Releases だけです。** 他の場所に再アップロードされたファイルは改変されている可能性があるので、ご注意ください。
+- キャラクターModなど他の人が作ったModファイルはこのツールとは別物で、その内容と権利は各作者にあります。
+- このツールは **現状のまま（AS IS）** 提供され、いかなる保証もありません。
 
 #### アップデート・サポート・ゲーム会社との関係・個人情報
-- **開発者の都合により、アップデート・サポート・配布は予告なくいつでも終了する場合があります。** 不具合修正・問い合わせ対応・今後のゲームアップデートへの対応は保証しておらず、ゲームアップデートにより機能の一部または全部がいつでも動作しなくなる可能性があります。
-- 本ツールは、バトル結果・報酬・通貨・確率、あるいは他プレイヤーとの競争に影響する機能を実装しないことを原則としています（無限ガチャも無料の「引き直し」のみを繰り返し、確率には干渉しません）。ただし制裁の有無はゲーム会社の判断に委ねられるため、上記の免責事項がそのまま適用されます。
-- ゲームの規約やお知らせでこうしたツールの使用が禁止された場合は、直ちに使用を中止してください。**ゲーム会社から要請があった場合は、該当機能の削除または配布中止を行うことがあります。**
-- 本ツールは作者や外部サーバーへ情報を送信せず、個人情報を一切収集しません。ゲームサーバーへの通信はゲーム本来の機能（例：新規装備ロック・無限ガチャの引き直し・音声ファイルの読み込み等）をそのまま呼び出すものに限られます。
-- 本免責事項は、適用法令が認める最大限の範囲で適用されます。内容は予告なく変更されることがあり、本リポジトリの最新 README が基準となります。翻訳間に相違がある場合は**韓国語版**を優先します。
+- 開発者の事情により、アップデート・サポート・配布は予告なく終了することがあり、ゲームのアップデートで一部の機能が止まることがあります。
+- バトル結果・報酬・通貨・確率や、他のユーザーとの競争に影響する機能は入れないことを原則としています（無限ガチャも無料の「引き直し」だけを繰り返し、確率には触れません）。
+- ゲームの規約やお知らせがこのようなツールの使用を禁止した場合は、それに従ってください。**ゲーム会社から要請があった場合、該当する機能を削除したり、配布を中止したりすることがあります。**
+- 作者や外部サーバーにいかなる情報も送らず、個人情報も収集しません。ゲームサーバーへのリクエストは、ゲーム自体の機能（新しい装備のロック・無限ガチャの引き直し・音声ファイルの読み込みなど）をそのまま呼び出すものだけです。
+- このご案内は、適用される法律が認める範囲で適用され、予告なく変更されることがあります（このリポジトリの最新の README が基準、翻訳に違いがある場合は韓国語の原文が優先）。
 
 ### 著作権・ライセンス
 - **Mod：** © 2026 Luvencia-dev — All rights reserved. **個人・非商用利用のみ許可**します。再配布・改変版の配布・販売および商用利用は禁止です（公式リポジトリのリンク共有は歓迎します）。詳細は [LICENSE](LICENSE) をご覧ください。
@@ -396,9 +366,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 
 ## 繁體中文
 
-> [!CAUTION]
-> **本工具為非官方測試版（Beta）。** 與遊戲公司（NEOWIZ・GAMFSN）無任何關聯，使用外部插件可能違反遊戲使用條款並導致帳號處分。  
-> **安裝或使用本工具，即視為同意頁面下方 [免責聲明](#disclaimer-zh) 的全部內容。** 若不同意，請勿安裝。
+> [!NOTE]
+> **非官方的粉絲自製工具**（與遊戲公司 NEOWIZ · GAMFSN 無關）。只收錄不會改變貨幣・戰鬥・機率等遊戲結果的便利功能，但畢竟是外部工具，請自行判斷是否使用。安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
 ### 簡介
 專為棕色塵埃2 **PC 版** 製作的 BepInEx 5 插件組合。  
@@ -422,8 +391,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 
 - **特別無限抽抽樂 — 自動重抽（預設關閉）**
   - 在結果畫面中，僅自動重複**免費的「重抽」**，直到出現符合設定條件（5★ 服裝 N 件以上・最多 5 件指定服裝）的結果即自動停止。
-  - **設計上不會自動按下確定（付費購買）按鈕。** 請務必自行確認購買。
-  - 每次只送出單一請求，待結果顯示後間隔設定秒數（2 秒／3 秒）才進行下一次。每次執行皆有上限次數（100／500／999 次），若偵測到伺服器錯誤、無回應、畫面切換、手動點擊或鑽石數量減少，會立即停止。
+  - **設計上不會自動按下確定（付費購買）按鈕。** 確定購買請自行操作。
+  - 每次只送出單一請求，待結果顯示後間隔設定秒數（2 秒／3 秒）才進行下一次。每次執行皆有上限次數（100／500／999 次），若偵測到伺服器錯誤、無回應、畫面切換、手動點擊或鑽石數量減少，就會停止。
 - **自動鎖定新裝備**
   - 將新取得且符合條件的裝備，透過遊戲內建的鎖定功能（與手動按鎖定按鈕相同的請求）自動上鎖。
   - 不會送出任何與戰鬥、獎勵、貨幣或機率相關的請求。
@@ -447,15 +416,15 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 5. **啟動遊戲並按 `F7`。**  
    **初次安裝時所有功能皆為關閉狀態**，請在 F7 視窗中僅開啟需要的功能。
 
-> [!WARNING]
-> **解壓縮注意事項：** Windows 內建的「全部解壓縮」預設會以壓縮檔名稱多建一層資料夾（例如 `遊戲資料夾\BD2MF_v1.0.13\BepInEx`），如此將無法載入。請**將目標路徑直接設為遊戲資料夾**，或打開 zip 後將裡面的 `BepInEx` 資料夾直接拖曳進遊戲資料夾。
+> [!IMPORTANT]
+> **解壓縮時的小提醒：** Windows 內建的「全部解壓縮」有時會以壓縮檔名稱多建一層資料夾（例如 `遊戲資料夾\BD2MF_v1.0.13\BepInEx`），這樣就無法載入。請**直接解壓縮到遊戲資料夾**，或把 zip 內的 `BepInEx` 資料夾拖曳到遊戲資料夾。
 
 > [!NOTE]
 > **保留原有 BepInEx 設定：** 本 zip 內附已設定 `HideManagerGameObject = true`（開啟 F7 視窗所需）的 `BepInEx\config\BepInEx.cfg`，解壓縮時會覆蓋舊檔。若想保留原本設定，請略過此檔案解壓縮，並自行在 `BepInEx.cfg` 的 `[Chainloader]` 區段加入 `HideManagerGameObject = true`。
 
 #### 曾使用其他 Mod 插件的玩家
-- **請務必移除功能重疊的其他插件。** 同時安裝可能導致重複套用或衝突（BepInEx 本體可繼續保留）。
-- ⚠️ **刪除舊插件前**，請先將裡面的 `mods` 資料夾（角色 Mod）移動或備份至 `BepInEx\plugins\BD2MF\BD2ModFramework\mods`。若直接刪除整個舊插件資料夾，角色 Mod 也會一併刪除且難以復原（若該資料夾尚未建立，手動以相同名稱建立即可）。
+- **請移除功能相同的其他插件。** 同時使用可能造成功能重複（BepInEx 本體可以保留）。
+- **刪除舊插件前**，請先將裡面的 `mods` 資料夾（角色 Mod）移動或備份至 `BepInEx\plugins\BD2MF\BD2ModFramework\mods`。整個刪除插件資料夾時，裡面的 Mod 也會一起刪除，只要照這個順序就沒問題（若資料夾還不存在，用相同名稱建立即可）。
 - 移動完成後，進入遊戲開啟 **F7 → 角色Mod → 啟用角色Mod**。
 
 ### 使用・更新・移除
@@ -465,11 +434,8 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 - 功能異常通知與遊戲更新後的自動檢查結果會顯示於 **F7 → 通知**。
 - 角色 Mod 請放置於 `BepInEx\plugins\BD2MF\BD2ModFramework\mods` 資料夾（本發布檔案不含任何 Mod）。
 
-> [!WARNING]
-> **語音版本注意事項：** 在台詞播放期間（大廳台詞、戰鬥、有緣之客劇情進行中）切換語音設定，可能會造成該句台詞中斷，或於下一個場景才生效。建議儘量在大廳或選單畫面切換。
-
-> [!TIP]
-> **Google Play 遊戲（PC 版）最佳化小技巧**（減少背景資源佔用・更新日處理方式）→ [TIPS_GooglePlayGames.md](TIPS_GooglePlayGames.md#繁體中文)
+> [!NOTE]
+> **語音版本小提醒：** 在台詞播放期間（大廳台詞、戰鬥、有緣之客劇情進行中）切換語音設定，該句台詞可能會中斷，或從下一個場景才生效。在大廳或選單畫面切換會比較順。
 
 #### 更新
 - 將新版 zip 依同樣方式覆蓋解壓縮至遊戲資料夾即可。
@@ -489,30 +455,24 @@ Press **F7** in game to open the settings window. Supports 한국어 · English 
 ---
 
 <a id="disclaimer-zh"></a>
-### ⚠️ 免責聲明（Disclaimer）
+### 說明・免責聲明（Disclaimer）
 
-**安裝或使用本工具，即視為同意以下全部條款。若不同意，請勿安裝或使用。**
+安裝或使用本工具，即視為同意以下內容。
 
-#### 責任與無保證
-- 本工具為個人製作的**非官方測試版工具**，與遊戲公司（**NEOWIZ・GAMFSN**）無任何關聯，亦未獲得其認可、保證或支援。
-- 遊戲使用條款可能禁止使用外部程式。**使用本工具可能導致帳號受到處分（警告、暫時停權、永久停權等）。**
-- **遊玩期間因本工具產生的一切損害，均完全由使用者自行承擔。作者不負任何責任，也不提供任何形式之補償**，包括但不限於：
-  - 帳號處分或帳號遺失；
-  - 道具、貨幣、裝備、服裝、遊戲進度等資料的遺失或非預期變更（包含自動鎖定、特別無限抽抽樂等未如預期運作的情況）；
-  - 錯過或略過想要的抽卡結果；
-  - 遊戲閃退、當機、錯誤、畫面異常，以及遊戲更新後的異常運作；
-  - 電腦、儲存裝置或其他程式之問題；
-  - 其他一切直接、間接、附帶或衍生性損害。
-- **唯一的官方下載來源為本儲存庫的 Releases 頁面。** 透過其他管道取得的檔案（重新上傳或修改版壓縮檔）可能夾帶惡意程式，作者對其造成之損害概不負責。
-- 角色 Mod 等**他人製作的 Mod 檔案與本工具無關**，其內容、權利與衍生問題均由該 Mod 製作者與使用者負責。
-- 本工具依「**現況**（AS IS）」提供，不附帶任何明示或默示保證（包括正常運作、安全性或特定用途之適用性）。
+#### 責任與保證
+- 這是個人製作的 **非官方粉絲自製工具**（測試版），與遊戲公司（**NEOWIZ · GAMFSN**）無關，未經其認可、保證或支援。
+- 由於是外部工具，可能與遊戲使用條款不符，請自行判斷是否使用。
+- **因本工具產生的問題，作者不負責任，也不提供補償。**
+- **唯一的官方發布處是本儲存庫的 Releases。** 其他地方重新上傳的檔案可能已被修改，請小心。
+- 角色Mod 等他人製作的 Mod 檔案與本工具無關，其內容與權利屬於各自的製作者。
+- 本工具以 **現況（AS IS）** 提供，不附任何保證。
 
-#### 更新・支援・與遊戲公司關係・個人資料
-- **視開發者情況，更新、支援與發布可能隨時在不另行通知下中止。** 本專案不承諾修正錯誤、回覆提問或對應未來遊戲改版；遊戲更新隨時可能導致部分或全部功能失效。
-- 本工具以不加入影響戰鬥結果、獎勵、貨幣、機率或玩家間競爭之功能為原則（無限抽抽樂僅重複免費「重抽」，不會改變機率）。然而是否處分仍由遊戲公司決定，上述免責聲明依然完全適用。
-- 若遊戲條款或官方公告禁止此類工具，請立即停止使用。**若接獲遊戲公司要求，將視情況移除相關功能或停止發布。**
-- 本工具不會向作者或任何外部伺服器傳送資料，也不會收集個人資訊。送往遊戲伺服器的請求皆僅為直接呼叫遊戲既有功能（例如：鎖定新裝備、無限抽抽樂重抽、載入語音資源等）。
-- 本免責聲明於適用法律允許之最大範圍內生效，並得不經通知隨時修訂，以本儲存庫最新 README 為準。若各語言版本存有歧異，概以**韓文版**為準。
+#### 更新・支援・與遊戲公司的關係・個人資料
+- 視開發者的情況，更新・支援・發布可能在不另行通知的情況下中止，遊戲更新也可能使部分功能停止運作。
+- 本工具以不加入影響戰鬥結果・獎勵・貨幣・機率或與其他玩家競爭的功能為原則（無限抽抽樂也只會重複免費的「重抽」，不會改變機率）。
+- 若遊戲的條款或公告禁止使用此類工具，請依其規定。**若遊戲公司提出要求，可能會移除相關功能或停止發布。**
+- 不會向作者或任何外部伺服器傳送任何資訊，也不收集個人資料。送往遊戲伺服器的請求，僅限於直接呼叫遊戲本身的功能（鎖定新裝備・無限抽抽樂的重抽・讀取語音檔等）。
+- 本說明在適用法律允許的範圍內適用，可能不另行通知而變更（以本儲存庫最新的 README 為準，各語言版本若有差異，以韓文原文為準）。
 
 ### 著作權與授權
 - **Mod：** © 2026 Luvencia-dev — All rights reserved. **僅限個人非商業用途使用**，禁止再發布、禁止散布修改版、禁止販售或商業利用（歡迎分享本儲存庫連結）。詳情請見 [LICENSE](LICENSE)。
