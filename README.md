@@ -18,7 +18,16 @@
 브라운더스트2 **PC 판**용 BepInEx 5 플러그인 모음입니다. 게임에서 **F7** 을 누르면 설정 창이 열립니다(한국어 · English · 日本語 · 繁體中文).  
 비공식 팬 메이드 도구이며 게임사와 관계가 없습니다. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
-**최근 변경 v1.0.15:** 판매 시세표에서 상점으로 이동하지 않던 문제 수정 · *v1.0.14:* 편의성 메뉴 추가(판매 시세표 · N작 자동화 — 처음엔 꺼짐) · 일부 모드 적용 문제 수정 — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.15:** 판매 시세표를 연 직후 품목 · 최고가 칸을 눌러도 상점으로 이동하지 않던 문제 수정
+- **v1.0.14:**
+  - 편의성 메뉴 추가(지도 넘기기도 이쪽으로)
+  - 판매 시세표: '보유한 아이템만 보기' 기억 · 품목이나 최고가 칸을 누르면 그 상점으로 이동
+  - N작 자동화: N등급 장비 제작 → 강화 → 자동 분해 반복(+7 일 때만 · 처음엔 꺼짐 · 재화를 쓰니 반복 횟수 확인)
+  - 일부 모드가 적용되지 않던 문제 수정(`.modfile` — 배경 그림 · 위치 · 크기)
+  - Spine 4.1 모드를 건너뛸 때 안내 문구 정리 · 그 모드의 `.modfile` 은 적용하지 않음
+  - F7 창을 여는 키를 바꿀 수 있게 됨(설정 파일 `bd2sim.hub.cfg` 의 `Open Key`)
+  - 문구 정리 · 알림 칸 정리
 
 ### 주요 기능
 
@@ -75,7 +84,16 @@
 BepInEx 5 plugins for the **PC version** of Brown Dust 2. Press **F7** in game to open the settings window (한국어 · English · 日本語 · 繁體中文).  
 An unofficial fan-made tool, not affiliated with the game company. By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
-**Latest v1.0.15:** Fixed the Selling Price List not going to the shop · *v1.0.14:* Added the Convenience menu (Selling Price List · Auto N-Grade Gear Crafting — off by default) · Fixed some mods not being applied — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.15:** Fixed clicking an item or the Highest Price entry right after opening the Selling Price List not going to that shop
+- **v1.0.14:**
+  - Added the Convenience menu (map paging moved here too)
+  - Selling Price List: remembers 'Show only owned items' · click an item or the Highest Price entry to go to that shop
+  - Auto N-Grade Gear Crafting: repeats craft → enhance → auto dismantle (only at +7 · off by default · it spends resources, so check the repeat count)
+  - Fixed some mods not being applied (`.modfile` — background image, position, size)
+  - Clearer message when Spine 4.1 mods are skipped · their `.modfile` is not applied
+  - The key that opens the F7 window can now be changed (`Open Key` in the settings file `bd2sim.hub.cfg`)
+  - Text cleanup · tidier Notices
 
 ### Features
 
@@ -132,7 +150,16 @@ By installing or using this tool, you agree to the following.
 ブラウンダスト2 **PC版** 用の BepInEx 5 プラグイン集です。ゲーム内で **F7** を押すと設定ウィンドウが開きます（한국어・English・日本語・繁體中文）。  
 非公式のファンメイドツールで、ゲーム会社とは関係ありません。インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
-**最新 v1.0.15：** 売却相場から商店へ移動しない問題を修正・*v1.0.14：* 便利機能メニューを追加（売却相場・N等級装備 自動製作 — 初期設定オフ）・一部のModが適用されない問題を修正 — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**最近の変更** — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.15：** 売却相場を開いた直後に品目や最高価格の欄を押しても、その商店へ移動しなかった問題を修正
+- **v1.0.14：**
+  - 便利機能メニューを追加（マップ切り替えもこちらへ）
+  - 売却相場：「所持中のアイテムのみ表示」を記憶・品目や最高価格の欄を押すとその商店へ移動
+  - N等級装備 自動製作：製作 → 強化 → 自動分解を繰り返し（+7 のときのみ・初期設定オフ・資源を消費するので繰り返し回数を確認）
+  - 一部のModが適用されない問題を修正（`.modfile` — 背景画像・位置・サイズ）
+  - Spine 4.1 のModをスキップするときの案内文を整理・そのModの `.modfile` は適用しません
+  - F7 ウィンドウを開くキーを変更できるように（設定ファイル `bd2sim.hub.cfg` の `Open Key`）
+  - テキストの整理・通知欄の整理
 
 ### 主な機能
 
@@ -189,7 +216,16 @@ By installing or using this tool, you agree to the following.
 棕色塵埃2 **PC 版** 專用的 BepInEx 5 插件組合。在遊戲內按 **F7** 即可開啟設定視窗（한국어・English・日本語・繁體中文）。  
 這是非官方的粉絲自製工具，與遊戲公司無關。安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
-**最新 v1.0.15：** 修正販售行情表無法前往商店的問題・*v1.0.14：* 新增便利功能選單（販售行情表・N等級裝備 自動製作 — 預設關閉）・修正部分 Mod 無法套用的問題 — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**最近更新** — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.15：** 修正剛開啟販售行情表時，點擊品項或最高價欄位也不會前往該商店的問題
+- **v1.0.14：**
+  - 新增便利功能選單（地圖翻頁循環也移至此處）
+  - 販售行情表：記住「僅查看持有的道具」・點擊品項或最高價欄位即前往該商店
+  - N等級裝備 自動製作：重複製作 → 強化 → 自動分解（僅限 +7・預設關閉・會消耗遊戲資源，請先確認重複次數）
+  - 修正部分 Mod 無法套用的問題（`.modfile` — 背景圖片・位置・大小）
+  - 整理略過 Spine 4.1 Mod 時的提示文字・不套用該 Mod 的 `.modfile`
+  - 可變更開啟 F7 視窗的按鍵（設定檔 `bd2sim.hub.cfg` 的 `Open Key`）
+  - 文字整理・通知欄整理
 
 ### 主要功能
 
