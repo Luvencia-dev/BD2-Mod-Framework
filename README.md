@@ -18,7 +18,7 @@
 브라운더스트2 **PC 판**용 BepInEx 5 플러그인 모음입니다. 게임에서 **F7** 을 누르면 설정 창이 열립니다(한국어 · English · 日本語 · 繁體中文).  
 비공식 팬 메이드 도구이며 게임사와 관계가 없습니다. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
-**최근 변경 v1.0.14:** 편의성 메뉴 추가(판매 시세표 · N작 자동화 — 처음엔 꺼짐) · 일부 모드가 적용되지 않던 문제 수정 — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**최근 변경 v1.0.15:** 판매 시세표에서 상점으로 이동하지 않던 문제 수정 · *v1.0.14:* 편의성 메뉴 추가(판매 시세표 · N작 자동화 — 처음엔 꺼짐) · 일부 모드 적용 문제 수정 — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 
 ### 주요 기능
 
@@ -75,7 +75,7 @@
 BepInEx 5 plugins for the **PC version** of Brown Dust 2. Press **F7** in game to open the settings window (한국어 · English · 日本語 · 繁體中文).  
 An unofficial fan-made tool, not affiliated with the game company. By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
-**Latest v1.0.14:** Added the Convenience menu (Selling Price List · Auto N-Grade Gear Crafting — off by default) · Fixed some mods not being applied — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**Latest v1.0.15:** Fixed the Selling Price List not going to the shop · *v1.0.14:* Added the Convenience menu (Selling Price List · Auto N-Grade Gear Crafting — off by default) · Fixed some mods not being applied — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 
 ### Features
 
@@ -132,7 +132,7 @@ By installing or using this tool, you agree to the following.
 ブラウンダスト2 **PC版** 用の BepInEx 5 プラグイン集です。ゲーム内で **F7** を押すと設定ウィンドウが開きます（한국어・English・日本語・繁體中文）。  
 非公式のファンメイドツールで、ゲーム会社とは関係ありません。インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
-**最新 v1.0.14：** 便利機能メニューを追加（売却相場・N等級装備 自動製作 — 初期設定オフ）・一部のModが適用されない問題を修正 — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**最新 v1.0.15：** 売却相場から商店へ移動しない問題を修正・*v1.0.14：* 便利機能メニューを追加（売却相場・N等級装備 自動製作 — 初期設定オフ）・一部のModが適用されない問題を修正 — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 
 ### 主な機能
 
@@ -189,7 +189,7 @@ By installing or using this tool, you agree to the following.
 棕色塵埃2 **PC 版** 專用的 BepInEx 5 插件組合。在遊戲內按 **F7** 即可開啟設定視窗（한국어・English・日本語・繁體中文）。  
 這是非官方的粉絲自製工具，與遊戲公司無關。安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
-**最新 v1.0.14：** 新增便利功能選單（販售行情表・N等級裝備 自動製作 — 預設關閉）・修正部分 Mod 無法套用的問題 — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+**最新 v1.0.15：** 修正販售行情表無法前往商店的問題・*v1.0.14：* 新增便利功能選單（販售行情表・N等級裝備 自動製作 — 預設關閉）・修正部分 Mod 無法套用的問題 — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 
 ### 主要功能
 
