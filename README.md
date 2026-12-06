@@ -20,7 +20,7 @@
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 - **v1.0.16:**
-  - 편의성 - 상점 즐겨찾기 추천 추가(F7 [적용] 한 번으로 추천 목록대로 즐겨찾기를 맞춤 · 구매는 하지 않음)
+  - 편의성 - 상점 즐겨찾기 추천 추가(F7 [적용] → 켤 것 · 끌 것 확인 → 적용 · 목록에 있는 상점에서 목록에 없는 즐겨찾기는 꺼짐 · 구매는 하지 않음 · 상점을 한 번 연 뒤 사용)
   - 편의성 - 요리 제작 추천 추가(요리하기 화면에서 추천 요리에 테두리 · 추천 요리만 보기)
   - 버그 수정 및 기능 개선(N작 MAX 재료 부족 때 멈춤 · 조사물 표시를 Mod Framework 안으로 등)
 - **v1.0.15:** 판매 시세표를 연 직후 품목 · 최고가 칸을 눌러도 상점으로 이동하지 않던 문제 수정
@@ -62,11 +62,11 @@
 **다른 모드 플러그인을 쓰던 분:** 같은 기능의 플러그인은 지워 주세요. 단, 지우기 **전에** 그 안의 `mods` 폴더(캐릭터 모드)를 `BepInEx\plugins\BD2MF\BD2ModFramework\mods` 로 옮겨 두세요. 폴더째 지우면 모드도 함께 지워집니다.
 
 ### 업데이트 · 제거
-- **업데이트:** 새 zip 을 같은 방법으로 덮어 풀면 됩니다. 설정과 `mods` 폴더는 그대로입니다. 게임 업데이트 뒤 맞지 않는 기능은 스스로 꺼집니다(**F7 → 알림**).
+- **업데이트:** 새 zip 을 같은 방법으로 덮어 풀면 됩니다. 설정과 `mods` 폴더는 그대로입니다(zip 의 `BepInEx\config\BepInEx.cfg` 는 새 파일로 바뀝니다). 게임 업데이트 뒤 맞지 않는 것을 찾은 기능은 스스로 꺼지고 **F7 → 알림**에 나옵니다.
 - **제거:** `BepInEx\plugins\BD2MF` 폴더를 지웁니다. 설정까지 지우려면 `BepInEx\config` 의 `bd2tools.manager.cfg` 와 `bd2sim.*` 도 지웁니다.
 
 ### 문의
-- 질문 · 제안은 [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions), 버그는 [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues) 에 남겨 주세요. 게임 버전 · 상황 · `BepInEx\LogOutput.log` 를 함께 주시면 도움이 됩니다(올리기 전에 개인 정보가 없는지 확인해 주세요).
+- 질문 · 제안은 [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions), 버그는 [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues) 에 남겨 주세요. 게임 버전 · 상황 · `BepInEx\LogOutput.log` 를 함께 주시면 도움이 됩니다(올리기 전에 로그에 `C:\Users\이름` 같은 경로가 있으면 지워 주세요).
 - F7 이 열리지 않으면 `BepInEx\config\BepInEx.cfg` 에 `HideManagerGameObject = true` 가 있는지, F7 키를 먼저 쓰는 다른 프로그램(녹화 · 오버레이 등)이 없는지 확인해 주세요.
 
 <a id="disclaimer-ko"></a>
@@ -76,13 +76,13 @@
 - 개인이 만든 **비공식 팬 메이드 도구**(베타)입니다. 게임사(**NEOWIZ · GAMFSN**)와 관계가 없고 승인 · 지원을 받지 않습니다.
 - 외부 도구라 게임 이용약관과 맞지 않을 수 있으니, 사용은 본인 판단으로 해 주세요. 게임사의 요청이 있으면 기능을 빼거나 배포를 멈출 수 있습니다.
 - **이 도구로 생긴 문제는 제작자가 책임지거나 보상하지 않습니다.** 있는 그대로(AS IS) 제공되며 어떤 보증도 하지 않습니다.
-- 스페셜 무한 뽑기 · N작 자동화 같은 자동 반복 기능은 처음엔 꺼져 있으며, 켜서 쓰는 것은 본인 판단과 책임으로 해 주세요.
+- 스페셜 무한 뽑기 · N작 자동화 · 상점 즐겨찾기 [적용]처럼 게임 조작을 대신하는 기능은 처음엔 꺼져 있거나 누를 때만 동작합니다. 쓰는 것은 본인 판단과 책임으로 해 주세요.
 - 업데이트 · 지원 · 배포는 개발자 사정에 따라 예고 없이 멈출 수 있습니다.
 - 공식 배포처는 이 저장소의 Releases 하나뿐입니다. 다른 곳에 올라온 파일은 변조되었을 수 있습니다.
 - 다른 사람이 만든 모드 파일의 내용과 권리는 그 제작자에게 있습니다.
 - 이 안내는 예고 없이 바뀔 수 있으며, 이 저장소의 최신 README 를 기준으로 합니다(번역이 다르면 한국어 우선).
 
-**저작권:** © 2026 Luvencia-dev — 개인 · 비상업적 사용만 허용, 재배포 · 수정판 배포 · 판매 금지([LICENSE](LICENSE)). Brown Dust 2 의 모든 권리는 **NEOWIZ / GAMFSN** 에 있으며, 배포 파일에 게임 파일 · BepInEx 는 들어 있지 않습니다.
+**저작권:** © 2026 Luvencia-dev — 개인 · 비상업적 사용만 허용, 재배포 · 수정판 배포 · 판매 금지([LICENSE](LICENSE)). Brown Dust 2 의 모든 권리는 **NEOWIZ / GAMFSN** 에 있으며, 배포 파일에 게임 파일과 BepInEx 본체는 들어 있지 않습니다(F7 이 열리게 하는 `BepInEx.cfg` 설정 파일만 들어 있고, 덮어쓰면 그 파일 설정이 바뀝니다).
 
 ---
 
@@ -93,7 +93,7 @@ An unofficial fan-made tool, not affiliated with the game company. By installing
 
 **Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 - **v1.0.16:**
-  - Convenience - Added Shop favorites recommendations (one [Apply] in F7 matches your favorites to the recommendation list · nothing is bought)
+  - Convenience - Added Shop favorites recommendations (F7 [Apply] → check what will be turned on/off → apply · in the listed shops, favorites not on the list are turned off · nothing is bought · open a shop once first)
   - Convenience - Added Cooking recommendations (frames on recommended dishes on the Cooking screen · show recommended only)
   - Bug fixes and improvements (N-grade crafting stops when MAX materials are short · Investigation Items moved into Mod Framework, etc.)
 - **v1.0.15:** Fixed clicking an item or the Highest Price entry right after opening the Selling Price List not going to that shop
@@ -116,7 +116,7 @@ An unofficial fan-made tool, not affiliated with the game company. By installing
 | **Gear** | Auto-lock new gear · UR4 · Exclusive gear filter |
 | **Secret Event** | Show hints right away · Show all hints · Interaction stage jump |
 | **Investigation Items** | Investigation items · Treasure chests · Jars |
-| **Special Infinite Draw** | Repeats the free "Redraw" until your conditions are met (never presses the paid Confirm button) |
+| **Special Infinite Draw** | Repeats the free "Redraw" until your conditions are met (does not press the paid Confirm button) |
 | **Convenience** | Shop Selling Price List · Shop favorites recommendations · Cooking recommendations · Auto N-Grade Gear Crafting · Map paging wraps around |
 | **Other Settings** | Turn off intro · title call · art post-processing · Free window size · Language |
 
@@ -135,11 +135,11 @@ An unofficial fan-made tool, not affiliated with the game company. By installing
 **Coming from another mod plugin:** Please remove plugins with the same features. But **before** deleting, move their `mods` folder (your character mods) to `BepInEx\plugins\BD2MF\BD2ModFramework\mods`. Deleting the plugin folder deletes the mods inside it too.
 
 ### Update · Uninstall
-- **Update:** Extract the new zip over the game folder the same way. Your settings and `mods` folder stay. After a game update, features that no longer match turn themselves off (**F7 → Notices**).
+- **Update:** Extract the new zip over the game folder the same way. Your settings and `mods` folder stay (the zip's `BepInEx\config\BepInEx.cfg` is replaced). After a game update, a feature that finds something no longer matches turns itself off and shows it in **F7 → Notices**.
 - **Uninstall:** Delete `BepInEx\plugins\BD2MF`. To remove settings too, also delete `bd2tools.manager.cfg` and `bd2sim.*` in `BepInEx\config`.
 
 ### Contact
-- Questions and ideas go to [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions), bugs to [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues). Your game version, what happened and `BepInEx\LogOutput.log` help a lot (please check the log for personal information first).
+- Questions and ideas go to [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions), bugs to [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues). Your game version, what happened and `BepInEx\LogOutput.log` help a lot (before posting, remove paths like `C:\Users\YourName` from the log).
 - If F7 does not open, check that `BepInEx\config\BepInEx.cfg` has `HideManagerGameObject = true`, and that no other program (recording, overlay, etc.) is using the F7 key.
 
 <a id="disclaimer-en"></a>
@@ -149,13 +149,13 @@ By installing or using this tool, you agree to the following.
 - This is an **unofficial fan-made tool** (beta) made by an individual. It is not affiliated with, endorsed by or supported by the game company (**NEOWIZ · GAMFSN**).
 - As an external tool, it may not be in line with the game's Terms of Service, so please use it at your own discretion. If the game company asks, features may be removed or distribution may stop.
 - **The author is not responsible for, and does not compensate for, problems caused by this tool.** It is provided "AS IS", without any warranty.
-- Auto-repeat features such as Special Infinite Draw and Auto N-Grade Gear Crafting are off by default; if you turn them on, please do so at your own discretion and responsibility.
+- Features that operate the game for you, such as Special Infinite Draw, Auto N-Grade Gear Crafting and Shop favorites [Apply], are off by default or run only when you press them. Please use them at your own discretion and responsibility.
 - Updates, support and distribution may stop without notice depending on the developer's circumstances.
 - The only official download is this repository's Releases. Files uploaded elsewhere may have been modified.
 - Mod files made by other people belong to their makers, including their content and rights.
 - This notice may change without notice; the latest README in this repository applies (if translations differ, the Korean text prevails).
 
-**Copyright:** © 2026 Luvencia-dev — personal, non-commercial use only; no redistribution, modified versions or selling ([LICENSE](LICENSE)). All rights to Brown Dust 2 belong to **NEOWIZ / GAMFSN**; no game files or BepInEx are included in the release.
+**Copyright:** © 2026 Luvencia-dev — personal, non-commercial use only; no redistribution, modified versions or selling ([LICENSE](LICENSE)). All rights to Brown Dust 2 belong to **NEOWIZ / GAMFSN**; the release includes no game files and not BepInEx itself (only a `BepInEx.cfg` settings file that lets F7 open; extracting it replaces that file's settings).
 
 ---
 
@@ -166,7 +166,7 @@ By installing or using this tool, you agree to the following.
 
 **最近の変更** — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 - **v1.0.16：**
-  - 便利機能 - ショップお気に入りのおすすめを追加（F7 の [適用] 一回でおすすめリストどおりにお気に入りを整える・購入はしない）
+  - 便利機能 - ショップお気に入りのおすすめを追加（F7 の [適用] → オン・オフにするものを確認 → 適用・リストにあるショップでリストにないお気に入りはオフ・購入はしない・先にショップを一度開く）
   - 便利機能 - おすすめ料理の表示を追加（料理画面でおすすめ料理に枠・おすすめ料理のみ表示）
   - 不具合の修正および機能の改善（N等級装備 自動製作の MAX で素材不足なら停止・調査物の表示を Mod Framework の中へ など）
 - **v1.0.15：** 売却相場を開いた直後に品目や最高価格の欄を押しても、その商店へ移動しなかった問題を修正
@@ -208,11 +208,11 @@ By installing or using this tool, you agree to the following.
 **他の Mod プラグインを使っていた方：** 同じ機能のプラグインは削除してください。ただし削除する **前に**、その中の `mods` フォルダー（キャラクターMod）を `BepInEx\plugins\BD2MF\BD2ModFramework\mods` へ移してください。フォルダーごと削除すると Mod も消えます。
 
 ### アップデート・アンインストール
-- **アップデート：** 新しい zip を同じ手順で上書き展開します。設定と `mods` フォルダーはそのまま残ります。ゲームのアップデート後、合わなくなった機能は自動でオフになります（**F7 → 通知**）。
+- **アップデート：** 新しい zip を同じ手順で上書き展開します。設定と `mods` フォルダーはそのまま残ります（zip の `BepInEx\config\BepInEx.cfg` は新しいファイルに置き換わります）。ゲームのアップデート後、合わない箇所を見つけた機能は自動でオフになり、**F7 → 通知** に表示されます。
 - **アンインストール：** `BepInEx\plugins\BD2MF` フォルダーを削除します。設定も消す場合は `BepInEx\config` の `bd2tools.manager.cfg` と `bd2sim.*` も削除します。
 
 ### お問い合わせ
-- 質問・提案は [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions)、不具合は [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues) へお願いします。ゲームのバージョン・状況・`BepInEx\LogOutput.log` を添えていただけると助かります（投稿前に個人情報がないかご確認ください）。
+- 質問・提案は [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions)、不具合は [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues) へお願いします。ゲームのバージョン・状況・`BepInEx\LogOutput.log` を添えていただけると助かります（投稿前に、ログに `C:\Users\名前` のようなパスがあれば消してください）。
 - F7 が開かない場合は、`BepInEx\config\BepInEx.cfg` に `HideManagerGameObject = true` があるか、F7 キーを先に使うほかのプログラム（録画・オーバーレイなど）がないか確認してください。
 
 <a id="disclaimer-ja"></a>
@@ -222,13 +222,13 @@ By installing or using this tool, you agree to the following.
 - 個人が作った **非公式のファンメイドツール**（ベータ版）です。ゲーム会社（**NEOWIZ · GAMFSN**）とは関係がなく、承認・サポートも受けていません。
 - 外部ツールのため、ゲームの利用規約に合わない場合があります。ご自身の判断でお使いください。ゲーム会社から要請があった場合、機能を削除したり配布を中止したりすることがあります。
 - **このツールによって生じた問題について、作者は責任を負わず、補償も行いません。** 現状のまま（AS IS）提供され、いかなる保証もありません。
-- スペシャル無限ガチャ・N等級装備 自動製作などの自動で繰り返す機能は初期設定でオフです。オンにして使う場合は、ご自身の判断と責任でお使いください。
+- スペシャル無限ガチャ・N等級装備 自動製作・ショップお気に入りの [適用] など、ゲーム操作を代わりに行う機能は、初期設定でオフか押したときだけ動きます。ご自身の判断と責任でお使いください。
 - アップデート・サポート・配布は、開発者の事情により予告なく終了することがあります。
 - 公式の配布先はこのリポジトリの Releases だけです。他の場所に上げられたファイルは改変されている可能性があります。
 - 他の人が作ったModファイルの内容と権利は、その作者にあります。
 - このご案内は予告なく変更されることがあり、このリポジトリの最新の README が基準です（翻訳に違いがある場合は韓国語が優先）。
 
-**著作権：** © 2026 Luvencia-dev — 個人・非商用利用のみ許可、再配布・改変版の配布・販売は禁止（[LICENSE](LICENSE)）。Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物にゲームファイル・BepInEx は含まれていません。
+**著作権：** © 2026 Luvencia-dev — 個人・非商用利用のみ許可、再配布・改変版の配布・販売は禁止（[LICENSE](LICENSE)）。Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物にゲームファイルと BepInEx 本体は含まれていません（F7 を開くための `BepInEx.cfg` 設定ファイルだけが入っており、上書きするとその設定が変わります）。
 
 ---
 
@@ -239,7 +239,7 @@ By installing or using this tool, you agree to the following.
 
 **最近更新** — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
 - **v1.0.16：**
-  - 便利功能 - 新增商店我的最愛推薦（在 F7 按一次 [套用] 即依推薦清單調整我的最愛・不會購買）
+  - 便利功能 - 新增商店我的最愛推薦（F7 [套用] → 確認要開啟・關閉的項目 → 套用・清單中的商店裡不在清單上的我的最愛會關閉・不會購買・請先開啟一次商店）
   - 便利功能 - 新增料理推薦（料理畫面中推薦料理加上外框・僅顯示推薦料理）
   - 錯誤修正及功能改善（N等級裝備 自動製作 MAX 材料不足時停止・調查物標記移入 Mod Framework 等）
 - **v1.0.15：** 修正剛開啟販售行情表時，點擊品項或最高價欄位也不會前往該商店的問題
@@ -281,11 +281,11 @@ By installing or using this tool, you agree to the following.
 **曾使用其他 Mod 插件的玩家：** 請移除功能相同的插件。但在刪除 **之前**，請先把裡面的 `mods` 資料夾（角色Mod）移到 `BepInEx\plugins\BD2MF\BD2ModFramework\mods`。整個刪除插件資料夾時，裡面的 Mod 也會一起刪除。
 
 ### 更新・移除
-- **更新：** 將新版 zip 依同樣方式覆蓋解壓縮即可，設定與 `mods` 資料夾會保留。遊戲改版後，不再相符的功能會自動關閉（**F7 → 通知**）。
+- **更新：** 將新版 zip 依同樣方式覆蓋解壓縮即可，設定與 `mods` 資料夾會保留（zip 內的 `BepInEx\config\BepInEx.cfg` 會換成新檔）。遊戲改版後，發現不相符之處的功能會自動關閉，並顯示在 **F7 → 通知**。
 - **移除：** 刪除 `BepInEx\plugins\BD2MF` 資料夾。若要連設定一起刪除，也請刪除 `BepInEx\config` 內的 `bd2tools.manager.cfg` 與 `bd2sim.*`。
 
 ### 聯絡
-- 問題與建議請至 [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions)，錯誤回報請至 [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues)。附上遊戲版本、發生經過與 `BepInEx\LogOutput.log` 會很有幫助（上傳前請確認不含個人資訊）。
+- 問題與建議請至 [Discussions](https://github.com/Luvencia-dev/BD2-Mod-Framework/discussions)，錯誤回報請至 [Issues](https://github.com/Luvencia-dev/BD2-Mod-Framework/issues)。附上遊戲版本、發生經過與 `BepInEx\LogOutput.log` 會很有幫助（上傳前若記錄中有 `C:\Users\名稱` 這類路徑請先刪除）。
 - 若 F7 無法開啟，請確認 `BepInEx\config\BepInEx.cfg` 中有 `HideManagerGameObject = true`，以及沒有其他程式（錄影、覆蓋層等）先佔用 F7 鍵。
 
 <a id="disclaimer-zh"></a>
@@ -295,10 +295,10 @@ By installing or using this tool, you agree to the following.
 - 這是個人製作的 **非官方粉絲自製工具**（測試版），與遊戲公司（**NEOWIZ · GAMFSN**）無關，未經其認可或支援。
 - 由於是外部工具，可能與遊戲使用條款不符，請自行判斷是否使用。若遊戲公司提出要求，可能會移除功能或停止發布。
 - **因本工具產生的問題，作者不負責任，也不提供補償。** 本工具以現況（AS IS）提供，不附任何保證。
-- 特別無限抽抽樂・N等級裝備 自動製作等自動重複功能預設為關閉，若要開啟使用，請自行判斷並自負責任。
+- 特別無限抽抽樂・N等級裝備 自動製作・商店我的最愛 [套用] 等代替你操作遊戲的功能，預設為關閉或只在按下時運作，請自行判斷並自負責任使用。
 - 視開發者的情況，更新・支援・發布可能不另行通知而中止。
 - 唯一的官方發布處是本儲存庫的 Releases，其他地方上傳的檔案可能已被修改。
 - 他人製作的 Mod 檔案，其內容與權利屬於各自的製作者。
 - 本說明可能不另行通知而變更，以本儲存庫最新的 README 為準（各語言版本若有差異，以韓文為準）。
 
-**著作權：** © 2026 Luvencia-dev — 僅限個人非商業用途，禁止再發布、發布修改版與販售（[LICENSE](LICENSE)）。Brown Dust 2 的一切權利屬 **NEOWIZ / GAMFSN** 所有，發布檔案不含遊戲檔案與 BepInEx。
+**著作權：** © 2026 Luvencia-dev — 僅限個人非商業用途，禁止再發布、發布修改版與販售（[LICENSE](LICENSE)）。Brown Dust 2 的一切權利屬 **NEOWIZ / GAMFSN** 所有，發布檔案不含遊戲檔案與 BepInEx 本體（只含讓 F7 能開啟的 `BepInEx.cfg` 設定檔，覆蓋後該檔設定會改變）。
