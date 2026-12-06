@@ -79,8 +79,9 @@ If translations differ, the Korean text prevails.
    software.
 
 8. Privacy
-   This software sends no information to the author or to any outside server and collects
-   no personal data.
+   This software sends no information to the author or to any server other than the game's
+   own server, and collects no personal data. (Some features send the game server the same
+   requests that the game's own buttons send.)
 
 9. Scope & Changes
    These terms apply to the fullest extent permitted by applicable law. They may change
@@ -90,7 +91,8 @@ If translations differ, the Korean text prevails.
 10. Third Parties
     "Brown Dust 2", its name, artwork, characters, and trademarks belong to their respective
     owners (NEOWIZ / GAMFSN). This software contains no game artwork or game files.
-    BepInEx and HarmonyX are not included and are subject to their own licenses.
+    BepInEx itself and HarmonyX are not included and are subject to their own licenses; the
+    release zip only includes a BepInEx.cfg settings file that lets the F7 window open.
 
 ==============================================================================================
 
@@ -132,8 +134,8 @@ If translations differ, the Korean text prevails.
    사람이 만든 모드 파일에 대해서는 책임지지 않습니다.
 
 8. 개인 정보
-   이 소프트웨어는 만든 사람이나 외부 서버로 어떤 정보도 보내지 않고, 개인 정보를
-   모으지 않습니다.
+   이 소프트웨어는 만든 사람이나 게임 서버가 아닌 다른 서버로는 정보를 보내지 않고,
+   개인 정보를 모으지 않습니다(일부 기능은 게임 버튼과 같은 요청을 게임 서버로 보냅니다).
 
 9. 적용 범위 · 변경
    이 조건은 관련 법이 허용하는 가장 넓은 범위까지 적용됩니다. 예고 없이 바뀔 수 있으며,
@@ -142,4 +144,5 @@ If translations differ, the Korean text prevails.
 10. 제3자
     "브라운더스트2(Brown Dust 2)"의 이름 · 그림 · 캐릭터 · 상표는 각 권리자
     (NEOWIZ / GAMFSN)의 것입니다. 이 소프트웨어에는 게임 그림이나 게임 파일이 들어 있지
-    않습니다. BepInEx · HarmonyX 는 들어 있지 않으며 각자의 라이선스를 따릅니다.
+    않습니다. BepInEx 본체 · HarmonyX 는 들어 있지 않으며 각자의 라이선스를 따릅니다
+    (배포 zip 에는 F7 창이 열리게 하는 BepInEx.cfg 설정 파일만 들어 있습니다).
