@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest"><strong>⬇ Download Latest Release (Releases)</strong></a>
+  <a href="https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest"><strong>Download Latest Release (Releases)</strong></a>
 </p>
 
 ---
