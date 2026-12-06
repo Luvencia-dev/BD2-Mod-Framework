@@ -15,7 +15,8 @@
 
 ## 한국어
 
-브라운더스트2 **PC 판**용 BepInEx 5 플러그인 모음입니다. 게임에서 **F7** 을 누르면 설정 창이 열립니다(한국어 · English · 日本語 · 繁體中文).  
+브라운더스트2 **PC 판**용 BepInEx 5 플러그인 모음입니다. 게임에서 **F7** 을 누르면 설정 창이 열립니다
+(한국어 · English · 日本語 · 繁體中文).  
 비공식 팬 메이드 도구이며 게임사와 관계가 없습니다. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
