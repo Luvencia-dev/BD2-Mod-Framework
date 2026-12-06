@@ -19,6 +19,10 @@
 비공식 팬 메이드 도구이며 게임사와 관계가 없습니다. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.16:**
+  - 편의성 - 상점 즐겨찾기 추천 추가(F7 [적용] 한 번으로 추천 목록대로 즐겨찾기를 맞춤 · 구매는 하지 않음)
+  - 편의성 - 요리 제작 추천 추가(요리하기 화면에서 추천 요리에 테두리 · 추천 요리만 보기)
+  - 버그 수정 및 기능 개선(N작 MAX 재료 부족 때 멈춤 · 조사물 표시를 Mod Framework 안으로 등)
 - **v1.0.15:** 판매 시세표를 연 직후 품목 · 최고가 칸을 눌러도 상점으로 이동하지 않던 문제 수정
 - **v1.0.14:**
   - 편의성 메뉴 추가(지도 넘기기도 이쪽으로)
@@ -40,8 +44,11 @@
 | **시크릿 이벤트** | 힌트 바로 보기 · 모든 힌트 · 상호작용 단계 이동 |
 | **조사물** | 조사물 · 보물상자 · 항아리 표시 |
 | **스페셜 무한 뽑기** | 조건이 나올 때까지 무료 '다시 뽑기' 자동 반복(유료 확정 버튼은 누르지 않음) |
-| **편의성** | 상점 판매 시세표 · N작 자동화 · 지도 넘기기 끝에서 처음으로 |
+| **편의성** | 상점 판매 시세표 · 상점 즐겨찾기 추천 · 요리 제작 추천 · N작 자동화 · 지도 넘기기 끝에서 처음으로 |
 | **기타 설정** | 인트로 · 타이틀 콜 · 그림 후처리 끄기 · 창 크기 자유 · 언어 |
+
+> [!CAUTION]
+> **1.0.15 이하를 쓰던 분은 `게임 폴더\BepInEx\plugins\BD2MF\BD2ResearchMarker` 폴더를 지워 주세요.** 조사물 표시는 이제 BD2ModFramework 안에 있어요. 남아 있어도 켜지지는 않지만 F7 알림이 계속 떠요. 지워지지 않으면 게임을 끄고 지워 주세요.
 
 ### 설치
 1. 게임을 완전히 끕니다.
@@ -85,6 +92,10 @@ BepInEx 5 plugins for the **PC version** of Brown Dust 2. Press **F7** in game t
 An unofficial fan-made tool, not affiliated with the game company. By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 **Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.16:**
+  - Convenience - Added Shop favorites recommendations (one [Apply] in F7 matches your favorites to the recommendation list · nothing is bought)
+  - Convenience - Added Cooking recommendations (frames on recommended dishes on the Cooking screen · show recommended only)
+  - Bug fixes and improvements (N-grade crafting stops when MAX materials are short · Investigation Items moved into Mod Framework, etc.)
 - **v1.0.15:** Fixed clicking an item or the Highest Price entry right after opening the Selling Price List not going to that shop
 - **v1.0.14:**
   - Added the Convenience menu (map paging moved here too)
@@ -106,8 +117,11 @@ An unofficial fan-made tool, not affiliated with the game company. By installing
 | **Secret Event** | Show hints right away · Show all hints · Interaction stage jump |
 | **Investigation Items** | Investigation items · Treasure chests · Jars |
 | **Special Infinite Draw** | Repeats the free "Redraw" until your conditions are met (never presses the paid Confirm button) |
-| **Convenience** | Shop Selling Price List · Auto N-Grade Gear Crafting · Map paging wraps around |
+| **Convenience** | Shop Selling Price List · Shop favorites recommendations · Cooking recommendations · Auto N-Grade Gear Crafting · Map paging wraps around |
 | **Other Settings** | Turn off intro · title call · art post-processing · Free window size · Language |
+
+> [!CAUTION]
+> **If you used 1.0.15 or earlier, please delete the `game folder\BepInEx\plugins\BD2MF\BD2ResearchMarker` folder.** Investigation Items is now inside BD2ModFramework. If the folder stays, it will not run, but an F7 notice keeps showing. If it can't be deleted, close the game and delete it.
 
 ### Installation
 1. Close the game completely.
@@ -151,6 +165,10 @@ By installing or using this tool, you agree to the following.
 非公式のファンメイドツールで、ゲーム会社とは関係ありません。インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
 **最近の変更** — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.16：**
+  - 便利機能 - ショップお気に入りのおすすめを追加（F7 の [適用] 一回でおすすめリストどおりにお気に入りを整える・購入はしない）
+  - 便利機能 - おすすめ料理の表示を追加（料理画面でおすすめ料理に枠・おすすめ料理のみ表示）
+  - 不具合の修正および機能の改善（N等級装備 自動製作の MAX で素材不足なら停止・調査物の表示を Mod Framework の中へ など）
 - **v1.0.15：** 売却相場を開いた直後に品目や最高価格の欄を押しても、その商店へ移動しなかった問題を修正
 - **v1.0.14：**
   - 便利機能メニューを追加（マップ切り替えもこちらへ）
@@ -172,8 +190,11 @@ By installing or using this tool, you agree to the following.
 | **シークレットイベント** | ヒントをすぐ表示・すべてのヒントを表示・インタラクション段階移動 |
 | **調査物** | 調査物・宝箱・壺の表示 |
 | **スペシャル無限ガチャ** | 条件が出るまで無料の「引き直し」を自動で繰り返し（有料の確定ボタンは押しません） |
-| **便利機能** | 商店の売却相場・N等級装備 自動製作・マップ切り替えを最後から最初へ |
+| **便利機能** | 商店の売却相場・ショップお気に入りのおすすめ・おすすめ料理の表示・N等級装備 自動製作・マップ切り替えを最後から最初へ |
 | **その他の設定** | イントロ・タイトルコール・イラストのポストエフェクトをオフ・ウィンドウサイズ自由・言語 |
+
+> [!CAUTION]
+> **1.0.15 以前を使っていた方は、`ゲームフォルダー\BepInEx\plugins\BD2MF\BD2ResearchMarker` フォルダーを削除してください。** 調査物の表示は BD2ModFramework の中に入りました。残っていても動きませんが、F7 の通知が出続けます。削除できない場合は、ゲームを終了してから削除してください。
 
 ### インストール
 1. ゲームを完全に終了します。
@@ -217,6 +238,10 @@ By installing or using this tool, you agree to the following.
 這是非官方的粉絲自製工具，與遊戲公司無關。安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
 **最近更新** — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
+- **v1.0.16：**
+  - 便利功能 - 新增商店我的最愛推薦（在 F7 按一次 [套用] 即依推薦清單調整我的最愛・不會購買）
+  - 便利功能 - 新增料理推薦（料理畫面中推薦料理加上外框・僅顯示推薦料理）
+  - 錯誤修正及功能改善（N等級裝備 自動製作 MAX 材料不足時停止・調查物標記移入 Mod Framework 等）
 - **v1.0.15：** 修正剛開啟販售行情表時，點擊品項或最高價欄位也不會前往該商店的問題
 - **v1.0.14：**
   - 新增便利功能選單（地圖翻頁循環也移至此處）
@@ -238,8 +263,11 @@ By installing or using this tool, you agree to the following.
 | **私密時刻** | 立即顯示提示・顯示所有提示・互動階段跳轉 |
 | **調查物** | 調查物・寶箱・甕標記 |
 | **特別無限抽抽樂** | 自動重複免費的「重抽」直到符合條件（不會按下付費的確定按鈕） |
-| **便利功能** | 商店販售行情表・N等級裝備 自動製作・地圖翻頁循環 |
+| **便利功能** | 商店販售行情表・商店我的最愛推薦・料理推薦・N等級裝備 自動製作・地圖翻頁循環 |
 | **其他設定** | 關閉開場影片・標題語音・角色圖片後製效果・自由調整視窗大小・語言 |
+
+> [!CAUTION]
+> **曾使用 1.0.15 以前版本的玩家，請刪除 `遊戲資料夾\BepInEx\plugins\BD2MF\BD2ResearchMarker` 資料夾。** 調查物標記現在已包含在 BD2ModFramework 中。資料夾留著也不會運作，但 F7 會一直顯示通知。若無法刪除，請先關閉遊戲再刪除。
 
 ### 安裝
 1. 完整關閉遊戲。
