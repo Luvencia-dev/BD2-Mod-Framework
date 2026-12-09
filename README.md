@@ -19,20 +19,8 @@
 비공식 팬 메이드 도구이며 게임사와 관계가 없습니다. 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.17:** 캐릭터 모드 관련 마이너 이슈 수정
-- **v1.0.16:**
-  - 편의성 - 상점 즐겨찾기 추천 추가(F7 [적용] → 켤 것 · 끌 것 확인 → 적용 · 목록에 있는 상점에서 목록에 없는 즐겨찾기는 꺼짐 · 구매는 하지 않음 · 상점을 한 번 연 뒤 사용)
-  - 편의성 - 요리 제작 추천 추가(요리하기 화면에서 추천 요리에 테두리 · 추천 요리만 보기)
-  - 버그 수정 및 기능 개선(N작 MAX 재료 부족 때 멈춤 · 조사물 표시를 Mod Framework 안으로 등)
-- **v1.0.15:** 판매 시세표를 연 직후 품목 · 최고가 칸을 눌러도 상점으로 이동하지 않던 문제 수정
-- **v1.0.14:**
-  - 편의성 메뉴 추가(지도 넘기기도 이쪽으로)
-  - 판매 시세표: '보유한 아이템만 보기' 기억 · 품목이나 최고가 칸을 누르면 그 상점으로 이동
-  - N작 자동화: N등급 장비 제작 → 강화 → 자동 분해 반복(+7 일 때만 · 처음엔 꺼짐 · 재화를 쓰니 반복 횟수 확인)
-  - 일부 모드가 적용되지 않던 문제 수정(`.modfile` — 배경 그림 · 위치 · 크기)
-  - Spine 4.1 모드를 건너뛸 때 안내 문구 정리 · 그 모드의 `.modfile` 은 적용하지 않음
-  - F7 창을 여는 키를 바꿀 수 있게 됨(설정 파일 `bd2sim.hub.cfg` 의 `Open Key`)
-  - 문구 정리 · 알림 칸 정리
+- **v1.0.18:** 캐릭터 모드 관련 오류 수정
+  - 캐릭터 모드가 정상적으로 작동하지 않는다면 이미지 버전에서 V3로 바꿔보세요.
 
 ### 주요 기능
 
@@ -93,20 +81,8 @@ BepInEx 5 plugins for the **PC version** of Brown Dust 2. Press **F7** in game t
 An unofficial fan-made tool, not affiliated with the game company. By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 **Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.17:** Fixed minor issues with Character Mod
-- **v1.0.16:**
-  - Convenience - Added Shop favorites recommendations (F7 [Apply] → check what will be turned on/off → apply · in the listed shops, favorites not on the list are turned off · nothing is bought · open a shop once first)
-  - Convenience - Added Cooking recommendations (frames on recommended dishes on the Cooking screen · show recommended only)
-  - Bug fixes and improvements (N-grade crafting stops when MAX materials are short · Investigation Items moved into Mod Framework, etc.)
-- **v1.0.15:** Fixed clicking an item or the Highest Price entry right after opening the Selling Price List not going to that shop
-- **v1.0.14:**
-  - Added the Convenience menu (map paging moved here too)
-  - Selling Price List: remembers 'Show only owned items' · click an item or the Highest Price entry to go to that shop
-  - Auto N-Grade Gear Crafting: repeats craft → enhance → auto dismantle (only at +7 · off by default · it spends resources, so check the repeat count)
-  - Fixed some mods not being applied (`.modfile` — background image, position, size)
-  - Clearer message when Spine 4.1 mods are skipped · their `.modfile` is not applied
-  - The key that opens the F7 window can now be changed (`Open Key` in the settings file `bd2sim.hub.cfg`)
-  - Text cleanup · tidier Notices
+- **v1.0.18:** Fixed errors with Character Mod
+  - If Character Mod doesn't work properly, try switching Image Version to V3.
 
 ### Features
 
@@ -167,20 +143,8 @@ By installing or using this tool, you agree to the following.
 非公式のファンメイドツールで、ゲーム会社とは関係ありません。インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
 **最近の変更** — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.17：** キャラクターMod関連の軽微な不具合を修正
-- **v1.0.16：**
-  - 便利機能 - ショップお気に入りのおすすめを追加（F7 の [適用] → オン・オフにするものを確認 → 適用・リストにあるショップでリストにないお気に入りはオフ・購入はしない・先にショップを一度開く）
-  - 便利機能 - おすすめ料理の表示を追加（料理画面でおすすめ料理に枠・おすすめ料理のみ表示）
-  - 不具合の修正および機能の改善（N等級装備 自動製作の MAX で素材不足なら停止・調査物の表示を Mod Framework の中へ など）
-- **v1.0.15：** 売却相場を開いた直後に品目や最高価格の欄を押しても、その商店へ移動しなかった問題を修正
-- **v1.0.14：**
-  - 便利機能メニューを追加（マップ切り替えもこちらへ）
-  - 売却相場：「所持中のアイテムのみ表示」を記憶・品目や最高価格の欄を押すとその商店へ移動
-  - N等級装備 自動製作：製作 → 強化 → 自動分解を繰り返し（+7 のときのみ・初期設定オフ・資源を消費するので繰り返し回数を確認）
-  - 一部のModが適用されない問題を修正（`.modfile` — 背景画像・位置・サイズ）
-  - Spine 4.1 のModをスキップするときの案内文を整理・そのModの `.modfile` は適用しません
-  - F7 ウィンドウを開くキーを変更できるように（設定ファイル `bd2sim.hub.cfg` の `Open Key`）
-  - テキストの整理・通知欄の整理
+- **v1.0.18：** キャラクターMod関連の不具合を修正
+  - キャラクターModが正常に動作しない場合は、画像バージョンを V3 に変えてみてください。
 
 ### 主な機能
 
@@ -241,20 +205,8 @@ By installing or using this tool, you agree to the following.
 這是非官方的粉絲自製工具，與遊戲公司無關。安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
 **最近更新** — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.17：** 修正角色Mod相關的小問題
-- **v1.0.16：**
-  - 便利功能 - 新增商店我的最愛推薦（F7 [套用] → 確認要開啟・關閉的項目 → 套用・清單中的商店裡不在清單上的我的最愛會關閉・不會購買・請先開啟一次商店）
-  - 便利功能 - 新增料理推薦（料理畫面中推薦料理加上外框・僅顯示推薦料理）
-  - 錯誤修正及功能改善（N等級裝備 自動製作 MAX 材料不足時停止・調查物標記移入 Mod Framework 等）
-- **v1.0.15：** 修正剛開啟販售行情表時，點擊品項或最高價欄位也不會前往該商店的問題
-- **v1.0.14：**
-  - 新增便利功能選單（地圖翻頁循環也移至此處）
-  - 販售行情表：記住「僅查看持有的道具」・點擊品項或最高價欄位即前往該商店
-  - N等級裝備 自動製作：重複製作 → 強化 → 自動分解（僅限 +7・預設關閉・會消耗遊戲資源，請先確認重複次數）
-  - 修正部分 Mod 無法套用的問題（`.modfile` — 背景圖片・位置・大小）
-  - 整理略過 Spine 4.1 Mod 時的提示文字・不套用該 Mod 的 `.modfile`
-  - 可變更開啟 F7 視窗的按鍵（設定檔 `bd2sim.hub.cfg` 的 `Open Key`）
-  - 文字整理・通知欄整理
+- **v1.0.18：** 修正角色Mod相關的錯誤
+  - 若角色Mod無法正常運作，請試著在圖片版本中改為 V3。
 
 ### 主要功能
 
