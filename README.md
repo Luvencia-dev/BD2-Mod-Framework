@@ -21,7 +21,7 @@
 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.19:** 캐릭터 모드 관련 기능 개선
+- **v1.0.20:** 편의 기능 일부 제거
 
 ### 주요 기능
 
@@ -33,8 +33,7 @@
 | **장비** | 새 장비 자동 잠금 · UR4 · 전용 장비 모아 보기 |
 | **시크릿 이벤트** | 힌트 바로 보기 · 모든 힌트 · 상호작용 단계 이동 |
 | **조사물** | 조사물 · 보물상자 · 항아리 표시 |
-| **스페셜 무한 뽑기** | 조건이 나올 때까지 무료 '다시 뽑기' 자동 반복(유료 확정 버튼은 누르지 않음) |
-| **편의성** | 상점 판매 시세표 · 상점 즐겨찾기 추천 · 요리 제작 추천 · N작 자동화 · 지도 넘기기 끝에서 처음으로 |
+| **편의성** | 상점 판매 시세표 · 요리 제작 추천 · 지도 넘기기 끝에서 처음으로 |
 | **기타 설정** | 인트로 · 타이틀 콜 · 그림 후처리 끄기 · 창 크기 자유 · 언어 |
 
 > [!CAUTION]
@@ -82,8 +81,6 @@ F7 에서 필요한 것만 켜 주세요.
   게임사의 요청이 있으면 기능을 빼거나 배포를 멈출 수 있습니다.
 - **이 도구로 생긴 문제는 제작자가 책임지거나 보상하지 않습니다.**\
   있는 그대로(AS IS) 제공되며 어떤 보증도 하지 않습니다.
-- 스페셜 무한 뽑기 · N작 자동화 · 상점 즐겨찾기 [적용]처럼 게임 조작을 대신하는 기능은 처음엔 꺼져 있거나 누를 때만 동작합니다.\
-  쓰는 것은 본인 판단과 책임으로 해 주세요.
 - 업데이트 · 지원 · 배포는 개발자 사정에 따라 예고 없이 멈출 수 있습니다.
 - 공식 배포처는 이 저장소의 Releases 하나뿐입니다.\
   다른 곳에 올라온 파일은 변조되었을 수 있습니다.
@@ -103,7 +100,7 @@ An unofficial fan-made tool, not affiliated with the game company.\
 By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 **Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.19:** Improved Character Mod features
+- **v1.0.20:** Removed some convenience features
 
 ### Features
 
@@ -115,8 +112,7 @@ By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 | **Gear** | Auto-lock new gear · UR4 · Exclusive gear filter |
 | **Secret Event** | Show hints right away · Show all hints · Interaction stage jump |
 | **Investigation Items** | Investigation items · Treasure chests · Jars |
-| **Special Infinite Draw** | Repeats the free "Redraw" until your conditions are met (does not press the paid Confirm button) |
-| **Convenience** | Shop Selling Price List · Shop favorites recommendations · Cooking recommendations · Auto N-Grade Gear Crafting · Map paging wraps around |
+| **Convenience** | Shop Selling Price List · Cooking recommendations · Map paging wraps around |
 | **Other Settings** | Turn off intro · title call · art post-processing · Free window size · Language |
 
 > [!CAUTION]
@@ -164,8 +160,6 @@ By installing or using this tool, you agree to the following.
   If the game company asks, features may be removed or distribution may stop.
 - **The author is not responsible for, and does not compensate for, problems caused by this tool.**\
   It is provided "AS IS", without any warranty.
-- Features that operate the game for you, such as Special Infinite Draw, Auto N-Grade Gear Crafting and Shop favorites [Apply], are off by default or run only when you press them.\
-  Please use them at your own discretion and responsibility.
 - Updates, support and distribution may stop without notice depending on the developer's circumstances.
 - The only official download is this repository's Releases.\
   Files uploaded elsewhere may have been modified.
@@ -185,7 +179,7 @@ All rights to Brown Dust 2 belong to **NEOWIZ / GAMFSN**; the release includes n
 インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
 **最近の変更** — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.19：** キャラクターMod関連の機能を改善
+- **v1.0.20：** 一部の便利機能を削除
 
 ### 主な機能
 
@@ -197,8 +191,7 @@ All rights to Brown Dust 2 belong to **NEOWIZ / GAMFSN**; the release includes n
 | **装備** | 新しい装備を自動ロック・UR4・専用装備だけ表示 |
 | **シークレットイベント** | ヒントをすぐ表示・すべてのヒントを表示・インタラクション段階移動 |
 | **調査物** | 調査物・宝箱・壺の表示 |
-| **スペシャル無限ガチャ** | 条件が出るまで無料の「引き直し」を自動で繰り返し（有料の確定ボタンは押しません） |
-| **便利機能** | 商店の売却相場・ショップお気に入りのおすすめ・おすすめ料理の表示・N等級装備 自動製作・マップ切り替えを最後から最初へ |
+| **便利機能** | 商店の売却相場・おすすめ料理の表示・マップ切り替えを最後から最初へ |
 | **その他の設定** | イントロ・タイトルコール・イラストのポストエフェクトをオフ・ウィンドウサイズ自由・言語 |
 
 > [!CAUTION]
@@ -247,8 +240,6 @@ F7 で必要な機能だけオンにしてください。
   ゲーム会社から要請があった場合、機能を削除したり配布を中止したりすることがあります。
 - **このツールによって生じた問題について、作者は責任を負わず、補償も行いません。**\
   現状のまま（AS IS）提供され、いかなる保証もありません。
-- スペシャル無限ガチャ・N等級装備 自動製作・ショップお気に入りの [適用] など、ゲーム操作を代わりに行う機能は、初期設定でオフか押したときだけ動きます。\
-  ご自身の判断と責任でお使いください。
 - アップデート・サポート・配布は、開発者の事情により予告なく終了することがあります。
 - 公式の配布先はこのリポジトリの Releases だけです。\
   他の場所に上げられたファイルは改変されている可能性があります。
@@ -268,7 +259,7 @@ Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物�
 安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
 **最近更新** — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.19：** 改善角色Mod相關功能
+- **v1.0.20：** 移除部分便利功能
 
 ### 主要功能
 
@@ -280,8 +271,7 @@ Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物�
 | **裝備** | 自動鎖定新裝備・只看 UR4・專用裝備 |
 | **私密時刻** | 立即顯示提示・顯示所有提示・互動階段跳轉 |
 | **調查物** | 調查物・寶箱・甕標記 |
-| **特別無限抽抽樂** | 自動重複免費的「重抽」直到符合條件（不會按下付費的確定按鈕） |
-| **便利功能** | 商店販售行情表・商店我的最愛推薦・料理推薦・N等級裝備 自動製作・地圖翻頁循環 |
+| **便利功能** | 商店販售行情表・料理推薦・地圖翻頁循環 |
 | **其他設定** | 關閉開場影片・標題語音・角色圖片後製效果・自由調整視窗大小・語言 |
 
 > [!CAUTION]
@@ -327,7 +317,6 @@ Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物�
   若遊戲公司提出要求，可能會移除功能或停止發布。
 - **因本工具產生的問題，作者不負責任，也不提供補償。**\
   本工具以現況（AS IS）提供，不附任何保證。
-- 特別無限抽抽樂・N等級裝備 自動製作・商店我的最愛 [套用] 等代替你操作遊戲的功能，預設為關閉或只在按下時運作，請自行判斷並自負責任使用。
 - 視開發者的情況，更新・支援・發布可能不另行通知而中止。
 - 唯一的官方發布處是本儲存庫的 Releases，其他地方上傳的檔案可能已被修改。
 - 他人製作的 Mod 檔案，其內容與權利屬於各自的製作者。
