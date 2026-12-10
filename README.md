@@ -36,12 +36,6 @@
 | **편의성** | 상점 판매 시세표 · 요리 제작 추천 · 지도 넘기기 끝에서 처음으로 |
 | **기타 설정** | 인트로 · 타이틀 콜 · 그림 후처리 끄기 · 창 크기 자유 · 언어 |
 
-> [!CAUTION]
-> **1.0.15 이하를 쓰던 분은 `게임 폴더\BepInEx\plugins\BD2MF\BD2ResearchMarker` 폴더를 지워 주세요.**\
-> 조사물 표시는 이제 BD2ModFramework 안에 있어요.\
-> 남아 있어도 켜지지는 않지만 F7 알림이 계속 떠요.\
-> 지워지지 않으면 게임을 끄고 지워 주세요.
-
 ### 설치
 1. 게임을 완전히 끕니다.
 2. [BepInEx 5.4.22 (Windows x64)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.22) 의 `BepInEx_x64_5.4.22.0.zip` 을 게임 폴더(`BrownDust II.exe` 가 있는 곳)에 풀고, 게임을 한 번 켰다 끕니다.\
@@ -114,12 +108,6 @@ By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 | **Investigation Items** | Investigation items · Treasure chests · Jars |
 | **Convenience** | Shop Selling Price List · Cooking recommendations · Map paging wraps around |
 | **Other Settings** | Turn off intro · title call · art post-processing · Free window size · Language |
-
-> [!CAUTION]
-> **If you used 1.0.15 or earlier, please delete the `game folder\BepInEx\plugins\BD2MF\BD2ResearchMarker` folder.**\
-> Investigation Items is now inside BD2ModFramework.\
-> If the folder stays, it will not run, but an F7 notice keeps showing.\
-> If it can't be deleted, close the game and delete it.
 
 ### Installation
 1. Close the game completely.
@@ -194,12 +182,6 @@ All rights to Brown Dust 2 belong to **NEOWIZ / GAMFSN**; the release includes n
 | **便利機能** | 商店の売却相場・おすすめ料理の表示・マップ切り替えを最後から最初へ |
 | **その他の設定** | イントロ・タイトルコール・イラストのポストエフェクトをオフ・ウィンドウサイズ自由・言語 |
 
-> [!CAUTION]
-> **1.0.15 以前を使っていた方は、`ゲームフォルダー\BepInEx\plugins\BD2MF\BD2ResearchMarker` フォルダーを削除してください。**\
-> 調査物の表示は BD2ModFramework の中に入りました。\
-> 残っていても動きませんが、F7 の通知が出続けます。\
-> 削除できない場合は、ゲームを終了してから削除してください。
-
 ### インストール
 1. ゲームを完全に終了します。
 2. [BepInEx 5.4.22（Windows x64）](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.22) の `BepInEx_x64_5.4.22.0.zip` をゲームフォルダー（`BrownDust II.exe` のある場所）に展開し、ゲームを一度起動して終了します。\
@@ -273,12 +255,6 @@ Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物�
 | **調查物** | 調查物・寶箱・甕標記 |
 | **便利功能** | 商店販售行情表・料理推薦・地圖翻頁循環 |
 | **其他設定** | 關閉開場影片・標題語音・角色圖片後製效果・自由調整視窗大小・語言 |
-
-> [!CAUTION]
-> **曾使用 1.0.15 以前版本的玩家，請刪除 `遊戲資料夾\BepInEx\plugins\BD2MF\BD2ResearchMarker` 資料夾。**\
-> 調查物標記現在已包含在 BD2ModFramework 中。\
-> 資料夾留著也不會運作，但 F7 會一直顯示通知。\
-> 若無法刪除，請先關閉遊戲再刪除。
 
 ### 安裝
 1. 完整關閉遊戲。
