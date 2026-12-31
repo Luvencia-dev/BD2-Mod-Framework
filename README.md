@@ -21,20 +21,20 @@
 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.20:** 편의 기능 일부 제거
+- **v1.0.21:** 12월 31일 업데이트 대응 · 일부 기능 개선 · 버그 수정과 최적화 작업 진행
 
 ### 주요 기능
 
 | F7 메뉴 | 기능 |
 |---|---|
 | **캐릭터 모드** | 캐릭터 모드 적용 · 새로고침 · 깨진 모드 점검 |
-| **이미지 버전** | 코스튬별 `기본` · `V2` · `V3` · `수정본` |
-| **음성 버전** | 캐릭터 대사 · 인연 손님 · 시크릿 이벤트 일본어(새 성우) · 캐릭터별 음성 |
-| **장비** | 새 장비 자동 잠금 · UR4 · 전용 장비 모아 보기 |
-| **시크릿 이벤트** | 힌트 바로 보기 · 모든 힌트 · 상호작용 단계 이동 |
-| **조사물** | 조사물 · 보물상자 · 항아리 표시 |
-| **편의성** | 상점 판매 시세표 · 요리 제작 추천 · 지도 넘기기 끝에서 처음으로 |
-| **기타 설정** | 인트로 · 타이틀 콜 · 그림 후처리 끄기 · 창 크기 자유 · 언어 |
+| **이미지 버전** | 코스튬별 `기본` · `V2` · `V3` · `수정본` 선택 (`V3` 가 있으면 처음 값은 `V3`) |
+| **음성 버전** | 캐릭터 대사 · 인연 손님 스토리 · 글루링 · 시크릿 이벤트 일본어 새 성우 · 캐릭터별 음성 |
+| **장비** | UR4 · 전용 장비 모아 보기 |
+| **시크릿 이벤트** | 힌트 바로 표시 · 모든 힌트 보기 · 상호작용 단계 이동 |
+| **조사물** | 조사물 · 보물상자 · 항아리 위치 표시 · 남은 수 안내 |
+| **편의성** | 판매 시세표(보유한 아이템만 보기 · 최고가 상점으로 이동) · 추천 요리 표시 · 지도 넘기기 끝에서 처음으로 |
+| **기타 설정** | 인트로 영상 · 타이틀 콜 · 캐릭터 그림 후처리 끄기 · 창 크기 조절 · 언어 |
 
 ### 설치
 1. 게임을 완전히 끕니다.
@@ -49,15 +49,18 @@
 **처음에는 모든 기능이 꺼져 있습니다.**\
 F7 에서 필요한 것만 켜 주세요.
 
+**캐릭터 모드 넣는 곳:** `BepInEx\plugins\BD2MF\BD2ModFramework\mods`\
+폴더가 없으면 만들고, 그 안에 모드 폴더를 넣어 주세요.
+
 **다른 모드 플러그인을 쓰던 분:** 같은 기능의 플러그인은 지워 주세요.\
-단, 지우기 **전에** 그 안의 `mods` 폴더(캐릭터 모드)를 `BepInEx\plugins\BD2MF\BD2ModFramework\mods` 로 옮겨 두세요.\
-폴더째 지우면 모드도 함께 지워집니다.
+지우기 **전에** 그 안의 `mods` 폴더(캐릭터 모드)를 위 경로로 옮겨 두세요. 폴더째 지우면 모드도 함께 지워집니다.
 
 ### 업데이트 · 제거
 - **업데이트:** 새 zip 을 같은 방법으로 덮어 풀면 됩니다.\
   설정과 `mods` 폴더는 그대로입니다(zip 의 `BepInEx\config\BepInEx.cfg` 는 새 파일로 바뀝니다).\
-  게임 업데이트 뒤 맞지 않는 것을 찾은 기능은 스스로 꺼지고 **F7 → 알림**에 나옵니다.
+  게임 업데이트 뒤 맞지 않는 곳이 발견된 기능은 스스로 꺼지고 **F7 → 알림**에 표시됩니다.
 - **제거:** `BepInEx\plugins\BD2MF` 폴더를 지웁니다.\
+  그 안의 `mods` 폴더(캐릭터 모드)도 함께 지워지니, 남기려면 먼저 다른 곳으로 옮겨 두세요.\
   설정까지 지우려면 `BepInEx\config` 의 `bd2tools.manager.cfg` 와 `bd2sim.*` 도 지웁니다.
 
 ### 문의
@@ -94,20 +97,20 @@ An unofficial fan-made tool, not affiliated with the game company.\
 By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 **Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.20:** Removed some convenience features
+- **v1.0.21:** Support for the December 31 update · Improvements to some features · Bug fixes and optimization
 
 ### Features
 
 | F7 Menu | Features |
 |---|---|
 | **Character Mod** | Apply character mods · Reload · Broken-mod check |
-| **Image Version** | `Default` · `V2` · `V3` · `Modified` per costume |
-| **Voice Version** | Character lines · Fated Guest · Secret Event Japanese (New Voice) · Voice per character |
-| **Gear** | Auto-lock new gear · UR4 · Exclusive gear filter |
-| **Secret Event** | Show hints right away · Show all hints · Interaction stage jump |
-| **Investigation Items** | Investigation items · Treasure chests · Jars |
-| **Convenience** | Shop Selling Price List · Cooking recommendations · Map paging wraps around |
-| **Other Settings** | Turn off intro · title call · art post-processing · Free window size · Language |
+| **Image Version** | Choose `Default` · `V2` · `V3` · `Modified` per costume (starts at `V3` where available) |
+| **Voice Version** | Character lines · Fated Guest stories · GluRing · Secret Event Japanese New Voice · Voice per character |
+| **Gear** | UR4 · Exclusive gear filter |
+| **Secret Event** | Show hints immediately · Show all hints · Interaction stage jump |
+| **Investigation Items** | Show investigation items · treasure chests · jars · Remaining counts |
+| **Convenience** | Selling Price List (owned items only · go to the highest-price shop) · Recommended dishes · Map paging wraps around |
+| **Other Settings** | Turn off intro video · title call · character art post-processing · Window size · Language |
 
 ### Installation
 1. Close the game completely.
@@ -122,15 +125,18 @@ By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 **All features start turned off.**\
 Turn on only what you need in F7.
 
+**Where to put character mods:** `BepInEx\plugins\BD2MF\BD2ModFramework\mods`\
+Create the folder if it does not exist, and put your mod folders inside it.
+
 **Coming from another mod plugin:** Please remove plugins with the same features.\
-But **before** deleting, move their `mods` folder (your character mods) to `BepInEx\plugins\BD2MF\BD2ModFramework\mods`.\
-Deleting the plugin folder deletes the mods inside it too.
+**Before** deleting, move their `mods` folder (your character mods) to the path above. Deleting the plugin folder deletes the mods inside it too.
 
 ### Update · Uninstall
 - **Update:** Extract the new zip over the game folder the same way.\
   Your settings and `mods` folder stay (the zip's `BepInEx\config\BepInEx.cfg` is replaced).\
-  After a game update, a feature that finds something no longer matches turns itself off and shows it in **F7 → Notices**.
+  After a game update, a feature that finds it no longer matches the game turns itself off and is listed in **F7 → Notices**.
 - **Uninstall:** Delete `BepInEx\plugins\BD2MF`.\
+  This also deletes the `mods` folder inside it (your character mods), so move it elsewhere first if you want to keep it.\
   To remove settings too, also delete `bd2tools.manager.cfg` and `bd2sim.*` in `BepInEx\config`.
 
 ### Contact
@@ -167,20 +173,20 @@ All rights to Brown Dust 2 belong to **NEOWIZ / GAMFSN**; the release includes n
 インストールした時点で、下の[ご案内・免責事項](#disclaimer-ja)に同意したものとみなします。
 
 **最近の変更** — [詳細](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.20：** 一部の便利機能を削除
+- **v1.0.21：** 12月31日アップデート対応・一部機能の改善・不具合の修正と最適化
 
 ### 主な機能
 
 | F7 メニュー | 機能 |
 |---|---|
 | **キャラクターMod** | キャラクターModの適用・再読み込み・壊れたModのチェック |
-| **画像バージョン** | コスチュームごとに `標準`・`V2`・`V3`・`修正版` |
-| **音声バージョン** | キャラクターのセリフ・絆の客・シークレットイベントの日本語（新たな声優）・キャラクター別の音声 |
-| **装備** | 新しい装備を自動ロック・UR4・専用装備だけ表示 |
+| **画像バージョン** | コスチュームごとに `標準`・`V2`・`V3`・`修正版` を選択（`V3` がある場合の初期値は `V3`） |
+| **音声バージョン** | キャラクターのセリフ・絆の客ストーリー・グルリング・シークレットイベントの日本語（新たな声優）・キャラクター別の音声 |
+| **装備** | UR4・専用装備だけ表示 |
 | **シークレットイベント** | ヒントをすぐ表示・すべてのヒントを表示・インタラクション段階移動 |
-| **調査物** | 調査物・宝箱・壺の表示 |
-| **便利機能** | 商店の売却相場・おすすめ料理の表示・マップ切り替えを最後から最初へ |
-| **その他の設定** | イントロ・タイトルコール・イラストのポストエフェクトをオフ・ウィンドウサイズ自由・言語 |
+| **調査物** | 調査物・宝箱・壺の位置表示・残り数の案内 |
+| **便利機能** | 売却相場（所持中のアイテムのみ表示・最高価格の商店へ移動）・おすすめ料理の表示・マップ切り替えを最後から最初へ |
+| **その他の設定** | イントロ映像・タイトルコール・キャラクターイラストのポストエフェクトをオフ・ウィンドウサイズの調整・言語 |
 
 ### インストール
 1. ゲームを完全に終了します。
@@ -195,15 +201,18 @@ All rights to Brown Dust 2 belong to **NEOWIZ / GAMFSN**; the release includes n
 **最初はすべての機能がオフです。**\
 F7 で必要な機能だけオンにしてください。
 
+**キャラクターModを入れる場所：** `BepInEx\plugins\BD2MF\BD2ModFramework\mods`\
+フォルダーがなければ作成し、その中にModのフォルダーを入れてください。
+
 **他の Mod プラグインを使っていた方：** 同じ機能のプラグインは削除してください。\
-ただし削除する **前に**、その中の `mods` フォルダー（キャラクターMod）を `BepInEx\plugins\BD2MF\BD2ModFramework\mods` へ移してください。\
-フォルダーごと削除すると Mod も消えます。
+削除する **前に**、その中の `mods` フォルダー（キャラクターMod）を上の場所へ移してください。フォルダーごと削除すると Mod も消えます。
 
 ### アップデート・アンインストール
 - **アップデート：** 新しい zip を同じ手順で上書き展開します。\
   設定と `mods` フォルダーはそのまま残ります（zip の `BepInEx\config\BepInEx.cfg` は新しいファイルに置き換わります）。\
-  ゲームのアップデート後、合わない箇所を見つけた機能は自動でオフになり、**F7 → 通知** に表示されます。
+  ゲームのアップデート後、合わない箇所が見つかった機能は自動でオフになり、**F7 → 通知** に表示されます。
 - **アンインストール：** `BepInEx\plugins\BD2MF` フォルダーを削除します。\
+  中の `mods` フォルダー（キャラクターMod）も一緒に消えるため、残したい場合は先に別の場所へ移してください。\
   設定も消す場合は `BepInEx\config` の `bd2tools.manager.cfg` と `bd2sim.*` も削除します。
 
 ### お問い合わせ
@@ -235,26 +244,26 @@ Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物�
 
 ## 繁體中文
 
-棕色塵埃2 **PC 版** 專用的 BepInEx 5 插件組合。\
+棕色塵埃2 **PC 版** 專用的 BepInEx 5 插件合集。\
 在遊戲內按 **F7** 即可開啟設定視窗（한국어・English・日本語・繁體中文）。  
 這是非官方的粉絲自製工具，與遊戲公司無關。\
 安裝即視為同意下方的[說明・免責聲明](#disclaimer-zh)。
 
 **最近更新** — [詳情](https://github.com/Luvencia-dev/BD2-Mod-Framework/releases/latest)
-- **v1.0.20：** 移除部分便利功能
+- **v1.0.21：** 12月31日更新對應・改善部分功能・錯誤修正與最佳化
 
 ### 主要功能
 
 | F7 選單 | 功能 |
 |---|---|
 | **角色Mod** | 套用角色Mod・重新載入・損壞 Mod 檢查 |
-| **圖片版本** | 依服裝選擇 `預設`・`V2`・`V3`・`修改版` |
-| **語音版本** | 角色台詞・有緣之客・私密時刻日語（新聲優）・依角色語音 |
-| **裝備** | 自動鎖定新裝備・只看 UR4・專用裝備 |
+| **圖片版本** | 依服裝選擇 `預設`・`V2`・`V3`・`修改版`（有 `V3` 時初始值為 `V3`） |
+| **語音版本** | 角色台詞・有緣之客故事・格魯通話・私密時刻日語新聲優・依角色語音 |
+| **裝備** | 只看 UR4・專用裝備 |
 | **私密時刻** | 立即顯示提示・顯示所有提示・互動階段跳轉 |
-| **調查物** | 調查物・寶箱・甕標記 |
-| **便利功能** | 商店販售行情表・料理推薦・地圖翻頁循環 |
-| **其他設定** | 關閉開場影片・標題語音・角色圖片後製效果・自由調整視窗大小・語言 |
+| **調查物** | 標示調查物・寶箱・甕的位置・剩餘數量 |
+| **便利功能** | 販售行情表（僅查看持有的道具・前往最高價商店）・標示推薦料理・地圖翻頁循環 |
+| **其他設定** | 關閉開場影片・標題語音・角色圖片後製效果・調整視窗大小・語言 |
 
 ### 安裝
 1. 完整關閉遊戲。
@@ -269,14 +278,17 @@ Brown Dust 2 の一切の権利は **NEOWIZ / GAMFSN** に帰属し、配布物�
 **初次使用時所有功能皆為關閉。**\
 請在 F7 中只開啟需要的功能。
 
+**角色Mod放置位置：** `BepInEx\plugins\BD2MF\BD2ModFramework\mods`\
+若沒有此資料夾請自行建立，再把 Mod 資料夾放進去。
+
 **曾使用其他 Mod 插件的玩家：** 請移除功能相同的插件。\
-但在刪除 **之前**，請先把裡面的 `mods` 資料夾（角色Mod）移到 `BepInEx\plugins\BD2MF\BD2ModFramework\mods`。\
-整個刪除插件資料夾時，裡面的 Mod 也會一起刪除。
+刪除 **之前**，請先把裡面的 `mods` 資料夾（角色Mod）移到上述位置。整個刪除插件資料夾時，裡面的 Mod 也會一起刪除。
 
 ### 更新・移除
 - **更新：** 將新版 zip 依同樣方式覆蓋解壓縮即可，設定與 `mods` 資料夾會保留（zip 內的 `BepInEx\config\BepInEx.cfg` 會換成新檔）。\
-  遊戲改版後，發現不相符之處的功能會自動關閉，並顯示在 **F7 → 通知**。
+  遊戲更新後，若發現與遊戲不相符，該功能會自動關閉，並顯示在 **F7 → 通知**。
 - **移除：** 刪除 `BepInEx\plugins\BD2MF` 資料夾。\
+  其中的 `mods` 資料夾（角色Mod）也會一起刪除，若要保留請先移到其他位置。\
   若要連設定一起刪除，也請刪除 `BepInEx\config` 內的 `bd2tools.manager.cfg` 與 `bd2sim.*`。
 
 ### 聯絡
